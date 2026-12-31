@@ -1,0 +1,11 @@
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+REC e3_malicious {"case": "client adds delta=100 to the masked TFHE output word w before re-encryption (rsqrt of 3.0)", "delta": 100, "honest": [0.5777634389661774], "tampered": [0.6080328383253403], "reference": 0.5773502691896258, "shift": 0.03026939935916284, "server_detected": false, "note": "no check exists in the protocol: the server unmasks linearly and continues", "time": "2026-12-26 18:00:32", "script_sha

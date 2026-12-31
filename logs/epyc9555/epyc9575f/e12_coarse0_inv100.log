@@ -1,0 +1,25 @@
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+inv100 original coarse_nonzero bad 0/16
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+inv100 original coarse_zero bad 15/16
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+inv100 fixed coarse_nonzero bad 0/16
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+inv100 fixed coarse_zero bad 0/16
+REC g2/e12_coarse0 {"name": "inv100", "Bc": 13, "probability_of_coarse_zero": 0.0001220703125, "simulated": false, "rows": [{"circuit": "original", "condition": "coarse_nonzero", "elements": 16, "bad": 0}, {"circuit": "original", "condition": "coarse_zero", "elements": 16, "bad": 15}, {"circuit": "fixed", "condition": "coarse_nonzero", "elements": 16, "bad": 0}, {"circuit": "fixed", "condition": "coarse_zero", "elem

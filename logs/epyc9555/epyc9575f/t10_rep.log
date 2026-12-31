@@ -1,0 +1,56 @@
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+RESULT {"table": "10", "fn": "GELU", "cfg": {"B": 10, "Bo": 22, "Bs": 13}, "repeats": 3, "S": 8, "pbs_per_element": 16, "hardware": {"cpu": "AMD EPYC 9575F 64-Core Processor", "cores": 27, "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition", "concrete_on_gpu": false, "python": "3.12.3"}, "time": "2026-12-26 15:10:35", "oracle": {"elements": 24, "bad": 0}}
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+RESULT {"table": "10", "fn": "GELU", "cfg": {"B": 11, "Bo": 22, "Bs": 13}, "repeats": 3, "S": 8, "pbs_per_element": 16, "hardware": {"cpu": "AMD EPYC 9575F 64-Core Processor", "cores": 27, "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition", "concrete_on_gpu": false, "python": "3.12.3"}, "time": "2026-12-26 15:11:44", "oracle": {"elements": 24, "bad": 0}}
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+RESULT {"table": "10", "fn": "SiLU", "cfg": {"B": 10, "Bo": 22, "Bs": 13}, "repeats": 3, "S": 8, "pbs_per_element": 16, "hardware": {"cpu": "AMD EPYC 9575F 64-Core Processor", "cores": 27, "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition", "concrete_on_gpu": false, "python": "3.12.3"}, "time": "2026-12-26 15:12:56", "oracle": {"elements": 24, "bad": 0}}
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+RESULT {"table": "10", "fn": "SiLU", "cfg": {"B": 11, "Bo": 22, "Bs": 13}, "repeats": 3, "S": 8, "pbs_per_element": 16, "hardware": {"cpu": "AMD EPYC 9575F 64-Core Processor", "cores": 27, "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition", "concrete_on_gpu": false, "python": "3.12.3"}, "time": "2026-12-26 15:14:07", "oracle": {"elements": 24, "bad": 0}}

@@ -1,0 +1,8 @@
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+REC e3_network {"case": "gelu", "link": "1gbit", "n_elements": 8, "wall_s": 29.053918328980217, "messages": [{"message": "1 masked CKKS ciphertext", "direction": "S2C", "bytes": 14682365, "seconds": 0.13318535801954567}, {"message": "2 TFHE-encrypted indices", "direction": "C2S", "bytes": 655976, "seconds": 0.0061811599880456924}, {"message": "3 TFHE masked result", "direction": "S2C", "bytes": 5247808, "seconds

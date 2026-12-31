@@ -1,0 +1,8 @@
+REC probe_mask {"lam": 0, "M": 128.0, "D": 100.0, "slots": 64, "trials": 6, "max_error": 1.4654744973086054e-08, "log2_max_error": -26.02405689712845, "time": "2026-12-26 14:32:30", "script_sha256": "e3340eaa2e224037"}
+REC probe_mask {"lam": 16, "M": 128.0, "D": 100.0, "slots": 64, "trials": 6, "max_error": 1.7372371985402424e-08, "log2_max_error": -25.778630009198732, "time": "2026-12-26 14:32:31", "script_sha256": "e3340eaa2e224037"}
+REC probe_mask {"lam": 20, "M": 128.0, "D": 100.0, "slots": 64, "trials": 6, "max_error": 1.3187212744014687e-07, "log2_max_error": -22.854356996158472, "time": "2026-12-26 14:32:31", "script_sha256": "e3340eaa2e224037"}
+REC probe_mask {"lam": 24, "M": 128.0, "D": 100.0, "slots": 64, "trials": 6, "max_error": 1.7606352571419848e-06, "log2_max_error": -19.11547250581959, "time": "2026-12-26 14:32:31", "script_sha256": "e3340eaa2e224037"}
+REC probe_mask {"lam": 28, "M": 128.0, "D": 100.0, "slots": 64, "trials": 6, "max_error": 3.51954218587025e-05, "log2_max_error": -14.794252695895278, "time": "2026-12-26 14:32:32", "script_sha256": "e3340eaa2e224037"}
+REC probe_mask {"lam": 32, "M": 128.0, "D": 100.0, "slots": 64, "trials": 6, "max_error": 0.00039015535367070697, "log2_max_error": -11.323663682902028, "time": "2026-12-26 14:32:32", "script_sha256": "e3340eaa2e224037"}
+REC probe_mask {"lam": 36, "M": 128.0, "D": 100.0, "slots": 64, "trials": 6, "max_error": 0.00883262633050208, "log2_max_error": -6.822941805948313, "time": "2026-12-26 14:32:32", "script_sha256": "e3340eaa2e224037"}
+REC probe_mask {"lam": 40, "M": 128.0, "D": 100.0, "slots": 64, "trials": 6, "max_error": 0.13562675147129255, "log2_max_error": -2.8822863263799614, "time": "2026-12-26 14:32:32", "script_sha256": "e3340eaa2e224037"}
