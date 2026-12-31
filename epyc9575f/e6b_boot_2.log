@@ -1,1 +1,0 @@
-REC g2/e6b_bootstrap {"status": "ran", "slots": 16, "level_budget": [3, 3], "scaling_bits": 50, "iterations": 1, "depth": 26, "levels_after": 6, "setup_s": 0.8750872611999512, "bootstrap_s": 1.9323136806488037, "precision_bits": 10.987945372995084, "single_iteration_precision_bits": null, "peak_rss_gb": 5.252336, "time": "2026-12-26 18:00:51", "script_sha256": "ada8ece3419c8fea"}
