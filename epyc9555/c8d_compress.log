@@ -1,4 +1,0 @@
-{"compress_input_ciphertexts": false, "compress_evaluation_keys": false, "B": 9, "chunk": 16, "oracle_bad": 0, "input_ct_bytes": 1311656, "evaluation_keys_bytes": 606994888, "output_ct_bytes_each": [1311656, 1311656], "status": "ran"}
-{"compress_input_ciphertexts": true, "compress_evaluation_keys": false, "B": 9, "chunk": 16, "oracle_bad": 0, "input_ct_bytes": 2216, "evaluation_keys_bytes": 606994888, "output_ct_bytes_each": [1311656, 1311656], "status": "ran"}
-{"compress_input_ciphertexts": false, "compress_evaluation_keys": true, "B": 9, "chunk": 16, "oracle_bad": 0, "input_ct_bytes": 1311656, "evaluation_keys_bytes": 375390696, "output_ct_bytes_each": [1311656, 1311656], "status": "ran"}
-{"compress_input_ciphertexts": true, "compress_evaluation_keys": true, "B": 9, "chunk": 16, "oracle_bad": 0, "input_ct_bytes": 2216, "evaluation_keys_bytes": 375390696, "output_ct_bytes_each": [1311656, 1311656], "status": "ran"}

@@ -1,7 +1,0 @@
-circuit inv100: chunk 4, PBS/element 11, reported p_error 8.48e-11, global_p_error 8.48e-11, keygen 0.9s
-  24 elements, 0 bad, 139s
-  48 elements, 0 bad, 264s
-  72 elements, 0 bad, 387s
-  96 elements, 0 bad, 510s
-time budget reached after 116 elements
-RESULT {"circuit": "inv100", "elements": 116, "bad": 0, "chunk": 4, "pbs_per_element": 11, "p_error_target": 1e-10, "p_error_reported": 8.476250360835575e-11, "global_p_error": 8.476250360835575e-11, "gpu": false, "seed": 7, "time_s": 614.6340100765228, "hardware": {"cores": 27, "python": "3.12.3"}, "time": "2026-12-27 21:39:49"}

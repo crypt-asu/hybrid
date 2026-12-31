@@ -1,1 +1,0 @@
-RESULT comm {"ckks_fresh_ct_bytes": 14682365, "ckks_masked_ct_server_to_client_bytes": 14682365, "tfhe_client_to_server_bytes": 411160, "tfhe_server_to_client_bytes": 164464, "ckks_client_to_server_bytes": 29364730, "rounds_per_transcoding": 2, "tfhe_evaluation_keys_bytes": 551682504, "ckks_evalmult_key_bytes": 56629259, "ckks_rotation_keys_bytes": 849405363}
