@@ -1,0 +1,265 @@
+An NVIDIA GPU may be present on this machine, but a CUDA-enabled jaxlib is not installed. Falling back to cpu.
+[2026-12-26 18:26:44.357] [info] [cheetah_mul.cc:335] CheetahMul uses 4 modulus for 64 bit input over 64 bit ring
+[2026-12-26 18:26:44.360] [info] [thread_pool.cc:30] Create a fixed thread pool with size 255
+[2026-12-26 18:26:44.400] [info] [cheetah_mul.cc:335] CheetahMul uses 4 modulus for 64 bit input over 64 bit ring
+[2026-12-26 18:26:44.404] [info] [thread_pool.cc:30] Create a fixed thread pool with size 255
+[2026-12-26 18:26:45.133] [info] [cheetah_dot.cc:310] CheetahDot uses 3@2 modulus 8192 degree for 64 bit ring (packing=enabled)
+[2026-12-26 18:26:45.139] [info] [cheetah_dot.cc:475] 1@4x16x16 => 4x16x16 Recv 0.176 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:26:45.144] [info] [cheetah_dot.cc:475] 1@4x16x16 => 4x16x16 Recv 0.299 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:26:45.152] [info] [cheetah_dot.cc:475] 1@16x16x4 => 16x16x4 Recv 0.176 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:26:45.152] [info] [cheetah_dot.cc:475] 1@16x16x4 => 16x16x4 Recv 0.176 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:26:45.200] [info] [cheetah_dot.cc:475] 1@4x16x4 => 4x16x4 Recv 0.176 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:26:45.203] [info] [cheetah_dot.cc:475] 1@4x16x4 => 4x16x4 Recv 0.176 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:26:46.211] [info] [cheetah_dot.cc:475] 1@4x16x16 => 4x16x16 Recv 0.176 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:26:46.218] [info] [cheetah_dot.cc:475] 1@4x16x16 => 4x16x16 Recv 0.176 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:26:46.267] [info] [cheetah_dot.cc:475] 1@4x4x16 => 4x4x16 Recv 0.176 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:26:46.275] [info] [cheetah_dot.cc:475] 1@4x4x16 => 4x4x16 Recv 0.176 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:26:46.283] [info] [cheetah_dot.cc:475] 1@4x16x16 => 4x16x16 Recv 0.176 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:26:46.291] [info] [cheetah_dot.cc:475] 1@4x16x16 => 4x16x16 Recv 0.299 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:26:46.325] [info] [cheetah_dot.cc:475] 1@4x16x8 => 4x16x8 Recv 0.176 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:26:46.330] [info] [cheetah_dot.cc:475] 1@4x16x8 => 4x16x8 Recv 0.298 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:26:47.522] [info] [cheetah_dot.cc:475] 1@4x8x16 => 4x8x16 Recv 0.176 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:26:47.528] [info] [cheetah_dot.cc:475] 1@4x8x16 => 4x8x16 Recv 0.299 MiB, Response 0.122 MiB Pack 0 ms (none)
+REC g2/e18_spu_block {"link": "unshaped", "test_index": 0, "field": "FM64", "online_time_s": 3.3243197120027617, "wire_bytes": 50682657, "client_cpu_s": 3.0357597409999997, "server_cpu_s": 2.640457797, "client_peak_rss_gb": 0.73922, "block_max_error": 0.028785451457872924, "block_mae": 0.0064573414712991795, "block_mse": 7.657130302348854e-05, "block_cosine": 0.9999992209788506, "pred": 7, "pred_float": 7, "label": 7,
+[2026-12-26 18:26:49.196] [info] [cheetah_mul.cc:335] CheetahMul uses 7 modulus for 128 bit input over 128 bit ring
+[2026-12-26 18:26:49.196] [info] [cheetah_mul.cc:335] CheetahMul uses 7 modulus for 128 bit input over 128 bit ring
+[2026-12-26 18:26:49.200] [info] [thread_pool.cc:30] Create a fixed thread pool with size 255
+[2026-12-26 18:26:49.201] [info] [thread_pool.cc:30] Create a fixed thread pool with size 255
+[2026-12-26 18:26:50.469] [info] [cheetah_dot.cc:310] CheetahDot uses 5@3 modulus 16384 degree for 128 bit ring (packing=enabled)
+[2026-12-26 18:26:50.488] [info] [cheetah_dot.cc:475] 1@4x16x16 => 4x16x16 Recv 0.601 MiB, Response 0.37 MiB Pack 0 ms (none)
+[2026-12-26 18:26:50.491] [info] [cheetah_dot.cc:475] 1@4x16x16 => 4x16x16 Recv 0.601 MiB, Response 0.37 MiB Pack 0 ms (none)
+[2026-12-26 18:26:50.509] [info] [cheetah_dot.cc:475] 1@16x16x4 => 16x16x4 Recv 0.601 MiB, Response 0.37 MiB Pack 0 ms (none)
+[2026-12-26 18:26:50.511] [info] [cheetah_dot.cc:475] 1@16x16x4 => 16x16x4 Recv 0.601 MiB, Response 0.37 MiB Pack 0 ms (none)
+[2026-12-26 18:26:50.530] [info] [cheetah_dot.cc:475] 1@4x16x4 => 4x16x4 Recv 0.601 MiB, Response 0.369 MiB Pack 0 ms (none)
+[2026-12-26 18:26:50.530] [info] [cheetah_dot.cc:475] 1@4x16x4 => 4x16x4 Recv 0.601 MiB, Response 0.369 MiB Pack 0 ms (none)
+[2026-12-26 18:26:51.582] [info] [cheetah_dot.cc:475] 1@4x16x16 => 4x16x16 Recv 0.601 MiB, Response 0.37 MiB Pack 0 ms (none)
+[2026-12-26 18:26:51.605] [info] [cheetah_dot.cc:475] 1@4x16x16 => 4x16x16 Recv 0.971 MiB, Response 0.37 MiB Pack 0 ms (none)
+[2026-12-26 18:26:51.631] [info] [cheetah_dot.cc:475] 1@4x4x16 => 4x4x16 Recv 0.601 MiB, Response 0.37 MiB Pack 0 ms (none)
+[2026-12-26 18:26:51.654] [info] [cheetah_dot.cc:475] 1@4x4x16 => 4x4x16 Recv 0.971 MiB, Response 0.37 MiB Pack 0 ms (none)
+[2026-12-26 18:26:51.674] [info] [cheetah_dot.cc:475] 1@4x16x16 => 4x16x16 Recv 0.601 MiB, Response 0.37 MiB Pack 0 ms (none)
+[2026-12-26 18:26:51.685] [info] [cheetah_dot.cc:475] 1@4x16x16 => 4x16x16 Recv 0.601 MiB, Response 0.37 MiB Pack 0 ms (none)
+[2026-12-26 18:26:51.732] [info] [cheetah_dot.cc:475] 1@4x16x8 => 4x16x8 Recv 0.601 MiB, Response 0.369 MiB Pack 0 ms (none)
+[2026-12-26 18:26:51.755] [info] [cheetah_dot.cc:475] 1@4x16x8 => 4x16x8 Recv 0.97 MiB, Response 0.369 MiB Pack 0 ms (none)
+[2026-12-26 18:26:52.944] [info] [cheetah_dot.cc:475] 1@4x8x16 => 4x8x16 Recv 0.601 MiB, Response 0.37 MiB Pack 0 ms (none)
+[2026-12-26 18:26:52.956] [info] [cheetah_dot.cc:475] 1@4x8x16 => 4x8x16 Recv 0.971 MiB, Response 0.37 MiB Pack 0 ms (none)
+REC g2/e18_spu_block {"link": "unshaped", "test_index": 0, "field": "FM128", "online_time_s": 3.9541946579993237, "wire_bytes": 165982909, "client_cpu_s": 4.805897053, "server_cpu_s": 4.284568774, "client_peak_rss_gb": 1.110668, "block_max_error": 0.024311526821032103, "block_mae": 0.00594630335418845, "block_mse": 6.176085139693107e-05, "block_cosine": 0.9999993781464405, "pred": 7, "pred_float": 7, "label": 7, "time
+[2026-12-26 18:26:54.671] [info] [cheetah_mul.cc:335] CheetahMul uses 4 modulus for 64 bit input over 64 bit ring
+[2026-12-26 18:26:54.672] [info] [cheetah_mul.cc:335] CheetahMul uses 4 modulus for 64 bit input over 64 bit ring
+[2026-12-26 18:26:54.674] [info] [thread_pool.cc:30] Create a fixed thread pool with size 255
+[2026-12-26 18:26:54.675] [info] [thread_pool.cc:30] Create a fixed thread pool with size 255
+[2026-12-26 18:26:55.429] [info] [cheetah_dot.cc:310] CheetahDot uses 3@2 modulus 8192 degree for 64 bit ring (packing=enabled)
+[2026-12-26 18:26:55.436] [info] [cheetah_dot.cc:475] 1@4x16x16 => 4x16x16 Recv 0.176 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:26:55.439] [info] [cheetah_dot.cc:475] 1@4x16x16 => 4x16x16 Recv 0.176 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:26:55.447] [info] [cheetah_dot.cc:475] 1@16x16x4 => 16x16x4 Recv 0.176 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:26:55.448] [info] [cheetah_dot.cc:475] 1@16x16x4 => 16x16x4 Recv 0.176 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:26:55.497] [info] [cheetah_dot.cc:475] 1@4x16x4 => 4x16x4 Recv 0.176 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:26:55.498] [info] [cheetah_dot.cc:475] 1@4x16x4 => 4x16x4 Recv 0.176 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:26:56.524] [info] [cheetah_dot.cc:475] 1@4x16x16 => 4x16x16 Recv 0.176 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:26:56.527] [info] [cheetah_dot.cc:475] 1@4x16x16 => 4x16x16 Recv 0.176 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:26:56.535] [info] [cheetah_dot.cc:475] 1@4x4x16 => 4x4x16 Recv 0.176 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:26:56.544] [info] [cheetah_dot.cc:475] 1@4x4x16 => 4x4x16 Recv 0.299 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:26:56.584] [info] [cheetah_dot.cc:475] 1@4x16x16 => 4x16x16 Recv 0.176 MiB, Response 0.123 MiB Pack 0 ms (none)
+[2026-12-26 18:26:56.589] [info] [cheetah_dot.cc:475] 1@4x16x16 => 4x16x16 Recv 0.176 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:26:56.615] [info] [cheetah_dot.cc:475] 1@4x16x8 => 4x16x8 Recv 0.176 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:26:56.624] [info] [cheetah_dot.cc:475] 1@4x16x8 => 4x16x8 Recv 0.298 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:26:57.834] [info] [cheetah_dot.cc:475] 1@4x8x16 => 4x8x16 Recv 0.176 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:26:57.836] [info] [cheetah_dot.cc:475] 1@4x8x16 => 4x8x16 Recv 0.176 MiB, Response 0.122 MiB Pack 0 ms (none)
+REC g2/e18_spu_block {"link": "unshaped", "test_index": 1, "field": "FM64", "online_time_s": 3.315133069001604, "wire_bytes": 50679758, "client_cpu_s": 3.183440086, "server_cpu_s": 3.776425014, "client_peak_rss_gb": 0.713216, "block_max_error": 0.031070821737557486, "block_mae": 0.00658572821710204, "block_mse": 7.976743370847913e-05, "block_cosine": 0.9999987855761026, "pred": 6, "pred_float": 6, "label": 6, "time": 
+[2026-12-26 18:26:59.456] [info] [cheetah_mul.cc:335] CheetahMul uses 7 modulus for 128 bit input over 128 bit ring
+[2026-12-26 18:26:59.458] [info] [cheetah_mul.cc:335] CheetahMul uses 7 modulus for 128 bit input over 128 bit ring
+[2026-12-26 18:26:59.461] [info] [thread_pool.cc:30] Create a fixed thread pool with size 255
+[2026-12-26 18:26:59.462] [info] [thread_pool.cc:30] Create a fixed thread pool with size 255
+[2026-12-26 18:27:00.780] [info] [cheetah_dot.cc:310] CheetahDot uses 5@3 modulus 16384 degree for 128 bit ring (packing=enabled)
+[2026-12-26 18:27:00.793] [info] [cheetah_dot.cc:475] 1@4x16x16 => 4x16x16 Recv 0.601 MiB, Response 0.37 MiB Pack 0 ms (none)
+[2026-12-26 18:27:00.804] [info] [cheetah_dot.cc:475] 1@4x16x16 => 4x16x16 Recv 0.971 MiB, Response 0.37 MiB Pack 0 ms (none)
+[2026-12-26 18:27:00.822] [info] [cheetah_dot.cc:475] 1@16x16x4 => 16x16x4 Recv 0.601 MiB, Response 0.37 MiB Pack 0 ms (none)
+[2026-12-26 18:27:00.824] [info] [cheetah_dot.cc:475] 1@16x16x4 => 16x16x4 Recv 0.601 MiB, Response 0.37 MiB Pack 0 ms (none)
+[2026-12-26 18:27:00.844] [info] [cheetah_dot.cc:475] 1@4x16x4 => 4x16x4 Recv 0.601 MiB, Response 0.369 MiB Pack 0 ms (none)
+[2026-12-26 18:27:00.844] [info] [cheetah_dot.cc:475] 1@4x16x4 => 4x16x4 Recv 0.601 MiB, Response 0.369 MiB Pack 0 ms (none)
+[2026-12-26 18:27:01.980] [info] [cheetah_dot.cc:475] 1@4x16x16 => 4x16x16 Recv 0.601 MiB, Response 0.37 MiB Pack 0 ms (none)
+[2026-12-26 18:27:02.008] [info] [cheetah_dot.cc:475] 1@4x16x16 => 4x16x16 Recv 0.971 MiB, Response 0.37 MiB Pack 0 ms (none)
+[2026-12-26 18:27:02.072] [info] [cheetah_dot.cc:475] 1@4x4x16 => 4x4x16 Recv 0.601 MiB, Response 0.37 MiB Pack 0 ms (none)
+[2026-12-26 18:27:02.084] [info] [cheetah_dot.cc:475] 1@4x4x16 => 4x4x16 Recv 0.971 MiB, Response 0.37 MiB Pack 0 ms (none)
+[2026-12-26 18:27:02.135] [info] [cheetah_dot.cc:475] 1@4x16x16 => 4x16x16 Recv 0.601 MiB, Response 0.37 MiB Pack 0 ms (none)
+[2026-12-26 18:27:02.150] [info] [cheetah_dot.cc:475] 1@4x16x16 => 4x16x16 Recv 0.601 MiB, Response 0.37 MiB Pack 0 ms (none)
+[2026-12-26 18:27:02.191] [info] [cheetah_dot.cc:475] 1@4x16x8 => 4x16x8 Recv 0.601 MiB, Response 0.369 MiB Pack 0 ms (none)
+[2026-12-26 18:27:02.201] [info] [cheetah_dot.cc:475] 1@4x16x8 => 4x16x8 Recv 0.97 MiB, Response 0.369 MiB Pack 0 ms (none)
+[2026-12-26 18:27:03.436] [info] [cheetah_dot.cc:475] 1@4x8x16 => 4x8x16 Recv 0.601 MiB, Response 0.37 MiB Pack 0 ms (none)
+[2026-12-26 18:27:03.448] [info] [cheetah_dot.cc:475] 1@4x8x16 => 4x8x16 Recv 0.971 MiB, Response 0.37 MiB Pack 0 ms (none)
+REC g2/e18_spu_block {"link": "unshaped", "test_index": 1, "field": "FM128", "online_time_s": 4.189818400976947, "wire_bytes": 165976578, "client_cpu_s": 4.86328673, "server_cpu_s": 4.808734533999999, "client_peak_rss_gb": 1.171652, "block_max_error": 0.02999477908542736, "block_mae": 0.006386443543506998, "block_mse": 7.623146515462158e-05, "block_cosine": 0.9999987824102441, "pred": 6, "pred_float": 6, "label": 6, "
+[2026-12-26 18:27:05.152] [info] [cheetah_mul.cc:335] CheetahMul uses 4 modulus for 64 bit input over 64 bit ring
+[2026-12-26 18:27:05.153] [info] [cheetah_mul.cc:335] CheetahMul uses 4 modulus for 64 bit input over 64 bit ring
+[2026-12-26 18:27:05.155] [info] [thread_pool.cc:30] Create a fixed thread pool with size 255
+[2026-12-26 18:27:05.156] [info] [thread_pool.cc:30] Create a fixed thread pool with size 255
+[2026-12-26 18:27:05.916] [info] [cheetah_dot.cc:310] CheetahDot uses 3@2 modulus 8192 degree for 64 bit ring (packing=enabled)
+[2026-12-26 18:27:05.921] [info] [cheetah_dot.cc:475] 1@4x16x16 => 4x16x16 Recv 0.176 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:27:05.926] [info] [cheetah_dot.cc:475] 1@4x16x16 => 4x16x16 Recv 0.299 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:27:05.934] [info] [cheetah_dot.cc:475] 1@16x16x4 => 16x16x4 Recv 0.176 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:27:05.935] [info] [cheetah_dot.cc:475] 1@16x16x4 => 16x16x4 Recv 0.176 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:27:05.943] [info] [cheetah_dot.cc:475] 1@4x16x4 => 4x16x4 Recv 0.176 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:27:05.944] [info] [cheetah_dot.cc:475] 1@4x16x4 => 4x16x4 Recv 0.176 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:27:06.962] [info] [cheetah_dot.cc:475] 1@4x16x16 => 4x16x16 Recv 0.176 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:27:06.970] [info] [cheetah_dot.cc:475] 1@4x16x16 => 4x16x16 Recv 0.176 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:27:06.978] [info] [cheetah_dot.cc:475] 1@4x4x16 => 4x4x16 Recv 0.176 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:27:06.986] [info] [cheetah_dot.cc:475] 1@4x4x16 => 4x4x16 Recv 0.299 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:27:06.995] [info] [cheetah_dot.cc:475] 1@4x16x16 => 4x16x16 Recv 0.176 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:27:07.002] [info] [cheetah_dot.cc:475] 1@4x16x16 => 4x16x16 Recv 0.299 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:27:07.029] [info] [cheetah_dot.cc:475] 1@4x16x8 => 4x16x8 Recv 0.176 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:27:07.037] [info] [cheetah_dot.cc:475] 1@4x16x8 => 4x16x8 Recv 0.298 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:27:08.223] [info] [cheetah_dot.cc:475] 1@4x8x16 => 4x8x16 Recv 0.176 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:27:08.227] [info] [cheetah_dot.cc:475] 1@4x8x16 => 4x8x16 Recv 0.176 MiB, Response 0.122 MiB Pack 0 ms (none)
+REC g2/e18_spu_block {"link": "unshaped", "test_index": 2, "field": "FM64", "online_time_s": 3.2317798850126565, "wire_bytes": 50681990, "client_cpu_s": 3.4167604120000004, "server_cpu_s": 2.797005431, "client_peak_rss_gb": 0.728536, "block_max_error": 0.01992243719876896, "block_mae": 0.004531177101274458, "block_mse": 3.829611426936363e-05, "block_cosine": 0.9999998071594065, "pred": 3, "pred_float": 3, "label": 3, 
+[2026-12-26 18:27:09.850] [info] [cheetah_mul.cc:335] CheetahMul uses 7 modulus for 128 bit input over 128 bit ring
+[2026-12-26 18:27:09.854] [info] [cheetah_mul.cc:335] CheetahMul uses 7 modulus for 128 bit input over 128 bit ring
+[2026-12-26 18:27:09.855] [info] [thread_pool.cc:30] Create a fixed thread pool with size 255
+[2026-12-26 18:27:09.859] [info] [thread_pool.cc:30] Create a fixed thread pool with size 255
+[2026-12-26 18:27:11.155] [info] [cheetah_dot.cc:310] CheetahDot uses 5@3 modulus 16384 degree for 128 bit ring (packing=enabled)
+[2026-12-26 18:27:11.174] [info] [cheetah_dot.cc:475] 1@4x16x16 => 4x16x16 Recv 0.601 MiB, Response 0.37 MiB Pack 0 ms (none)
+[2026-12-26 18:27:11.175] [info] [cheetah_dot.cc:475] 1@4x16x16 => 4x16x16 Recv 0.601 MiB, Response 0.37 MiB Pack 0 ms (none)
+[2026-12-26 18:27:11.196] [info] [cheetah_dot.cc:475] 1@16x16x4 => 16x16x4 Recv 0.601 MiB, Response 0.37 MiB Pack 0 ms (none)
+[2026-12-26 18:27:11.198] [info] [cheetah_dot.cc:475] 1@16x16x4 => 16x16x4 Recv 0.601 MiB, Response 0.37 MiB Pack 0 ms (none)
+[2026-12-26 18:27:11.218] [info] [cheetah_dot.cc:475] 1@4x16x4 => 4x16x4 Recv 0.601 MiB, Response 0.369 MiB Pack 0 ms (none)
+[2026-12-26 18:27:11.219] [info] [cheetah_dot.cc:475] 1@4x16x4 => 4x16x4 Recv 0.601 MiB, Response 0.369 MiB Pack 0 ms (none)
+[2026-12-26 18:27:12.320] [info] [cheetah_dot.cc:475] 1@4x16x16 => 4x16x16 Recv 0.601 MiB, Response 0.37 MiB Pack 0 ms (none)
+[2026-12-26 18:27:12.333] [info] [cheetah_dot.cc:475] 1@4x16x16 => 4x16x16 Recv 0.601 MiB, Response 0.37 MiB Pack 0 ms (none)
+[2026-12-26 18:27:12.357] [info] [cheetah_dot.cc:475] 1@4x4x16 => 4x4x16 Recv 0.601 MiB, Response 0.37 MiB Pack 0 ms (none)
+[2026-12-26 18:27:12.382] [info] [cheetah_dot.cc:475] 1@4x4x16 => 4x4x16 Recv 0.971 MiB, Response 0.37 MiB Pack 0 ms (none)
+[2026-12-26 18:27:12.424] [info] [cheetah_dot.cc:475] 1@4x16x16 => 4x16x16 Recv 0.601 MiB, Response 0.37 MiB Pack 0 ms (none)
+[2026-12-26 18:27:12.448] [info] [cheetah_dot.cc:475] 1@4x16x16 => 4x16x16 Recv 0.971 MiB, Response 0.37 MiB Pack 0 ms (none)
+[2026-12-26 18:27:12.537] [info] [cheetah_dot.cc:475] 1@4x16x8 => 4x16x8 Recv 0.601 MiB, Response 0.369 MiB Pack 0 ms (none)
+[2026-12-26 18:27:12.561] [info] [cheetah_dot.cc:475] 1@4x16x8 => 4x16x8 Recv 0.601 MiB, Response 0.369 MiB Pack 0 ms (none)
+[2026-12-26 18:27:13.740] [info] [cheetah_dot.cc:475] 1@4x8x16 => 4x8x16 Recv 0.601 MiB, Response 0.37 MiB Pack 0 ms (none)
+[2026-12-26 18:27:13.753] [info] [cheetah_dot.cc:475] 1@4x8x16 => 4x8x16 Recv 0.971 MiB, Response 0.37 MiB Pack 0 ms (none)
+REC g2/e18_spu_block {"link": "unshaped", "test_index": 2, "field": "FM128", "online_time_s": 4.090631836006651, "wire_bytes": 165972967, "client_cpu_s": 4.796686216, "server_cpu_s": 4.0359925, "client_peak_rss_gb": 1.165932, "block_max_error": 0.02285212469876896, "block_mae": 0.00594481466337949, "block_mse": 6.297553635920419e-05, "block_cosine": 0.9999997500748861, "pred": 3, "pred_float": 3, "label": 3, "time": "
+[2026-12-26 18:27:15.453] [info] [cheetah_mul.cc:335] CheetahMul uses 4 modulus for 64 bit input over 64 bit ring
+[2026-12-26 18:27:15.453] [info] [cheetah_mul.cc:335] CheetahMul uses 4 modulus for 64 bit input over 64 bit ring
+[2026-12-26 18:27:15.456] [info] [thread_pool.cc:30] Create a fixed thread pool with size 255
+[2026-12-26 18:27:15.456] [info] [thread_pool.cc:30] Create a fixed thread pool with size 255
+[2026-12-26 18:27:16.223] [info] [cheetah_dot.cc:310] CheetahDot uses 3@2 modulus 8192 degree for 64 bit ring (packing=enabled)
+[2026-12-26 18:27:16.227] [info] [cheetah_dot.cc:475] 1@4x16x16 => 4x16x16 Recv 0.176 MiB, Response 0.123 MiB Pack 0 ms (none)
+[2026-12-26 18:27:16.234] [info] [cheetah_dot.cc:475] 1@4x16x16 => 4x16x16 Recv 0.299 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:27:16.241] [info] [cheetah_dot.cc:475] 1@16x16x4 => 16x16x4 Recv 0.176 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:27:16.241] [info] [cheetah_dot.cc:475] 1@16x16x4 => 16x16x4 Recv 0.176 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:27:16.248] [info] [cheetah_dot.cc:475] 1@4x16x4 => 4x16x4 Recv 0.176 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:27:16.252] [info] [cheetah_dot.cc:475] 1@4x16x4 => 4x16x4 Recv 0.298 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:27:17.317] [info] [cheetah_dot.cc:475] 1@4x16x16 => 4x16x16 Recv 0.176 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:27:17.320] [info] [cheetah_dot.cc:475] 1@4x16x16 => 4x16x16 Recv 0.176 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:27:17.328] [info] [cheetah_dot.cc:475] 1@4x4x16 => 4x4x16 Recv 0.176 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:27:17.333] [info] [cheetah_dot.cc:475] 1@4x4x16 => 4x4x16 Recv 0.176 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:27:17.345] [info] [cheetah_dot.cc:475] 1@4x16x16 => 4x16x16 Recv 0.176 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:27:17.349] [info] [cheetah_dot.cc:475] 1@4x16x16 => 4x16x16 Recv 0.299 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:27:17.410] [info] [cheetah_dot.cc:475] 1@4x16x8 => 4x16x8 Recv 0.176 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:27:17.411] [info] [cheetah_dot.cc:475] 1@4x16x8 => 4x16x8 Recv 0.176 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:27:18.599] [info] [cheetah_dot.cc:475] 1@4x8x16 => 4x8x16 Recv 0.176 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:27:18.601] [info] [cheetah_dot.cc:475] 1@4x8x16 => 4x8x16 Recv 0.176 MiB, Response 0.122 MiB Pack 0 ms (none)
+REC g2/e18_spu_block {"link": "unshaped", "test_index": 3, "field": "FM64", "online_time_s": 3.2895747650181875, "wire_bytes": 50682233, "client_cpu_s": 2.855272128, "server_cpu_s": 2.624763195, "client_peak_rss_gb": 0.735816, "block_max_error": 0.04413739761139368, "block_mae": 0.009239262675948361, "block_mse": 0.00015625013134104994, "block_cosine": 0.9999984693023277, "pred": 7, "pred_float": 7, "label": 7, "time"
+[2026-12-26 18:27:20.253] [info] [cheetah_mul.cc:335] CheetahMul uses 7 modulus for 128 bit input over 128 bit ring
+[2026-12-26 18:27:20.253] [info] [cheetah_mul.cc:335] CheetahMul uses 7 modulus for 128 bit input over 128 bit ring
+[2026-12-26 18:27:20.258] [info] [thread_pool.cc:30] Create a fixed thread pool with size 255
+[2026-12-26 18:27:20.258] [info] [thread_pool.cc:30] Create a fixed thread pool with size 255
+[2026-12-26 18:27:21.597] [info] [cheetah_dot.cc:310] CheetahDot uses 5@3 modulus 16384 degree for 128 bit ring (packing=enabled)
+[2026-12-26 18:27:21.618] [info] [cheetah_dot.cc:475] 1@4x16x16 => 4x16x16 Recv 0.601 MiB, Response 0.37 MiB Pack 0 ms (none)
+[2026-12-26 18:27:21.619] [info] [cheetah_dot.cc:475] 1@4x16x16 => 4x16x16 Recv 0.601 MiB, Response 0.37 MiB Pack 0 ms (none)
+[2026-12-26 18:27:21.640] [info] [cheetah_dot.cc:475] 1@16x16x4 => 16x16x4 Recv 0.601 MiB, Response 0.37 MiB Pack 0 ms (none)
+[2026-12-26 18:27:21.640] [info] [cheetah_dot.cc:475] 1@16x16x4 => 16x16x4 Recv 0.601 MiB, Response 0.37 MiB Pack 0 ms (none)
+[2026-12-26 18:27:21.661] [info] [cheetah_dot.cc:475] 1@4x16x4 => 4x16x4 Recv 0.601 MiB, Response 0.369 MiB Pack 0 ms (none)
+[2026-12-26 18:27:21.663] [info] [cheetah_dot.cc:475] 1@4x16x4 => 4x16x4 Recv 0.601 MiB, Response 0.369 MiB Pack 0 ms (none)
+[2026-12-26 18:27:22.720] [info] [cheetah_dot.cc:475] 1@4x16x16 => 4x16x16 Recv 0.601 MiB, Response 0.37 MiB Pack 0 ms (none)
+[2026-12-26 18:27:22.733] [info] [cheetah_dot.cc:475] 1@4x16x16 => 4x16x16 Recv 0.601 MiB, Response 0.37 MiB Pack 0 ms (none)
+[2026-12-26 18:27:22.754] [info] [cheetah_dot.cc:475] 1@4x4x16 => 4x4x16 Recv 0.601 MiB, Response 0.37 MiB Pack 0 ms (none)
+[2026-12-26 18:27:22.767] [info] [cheetah_dot.cc:475] 1@4x4x16 => 4x4x16 Recv 0.601 MiB, Response 0.37 MiB Pack 0 ms (none)
+[2026-12-26 18:27:22.822] [info] [cheetah_dot.cc:475] 1@4x16x16 => 4x16x16 Recv 0.601 MiB, Response 0.37 MiB Pack 0 ms (none)
+[2026-12-26 18:27:22.823] [info] [cheetah_dot.cc:475] 1@4x16x16 => 4x16x16 Recv 0.601 MiB, Response 0.37 MiB Pack 0 ms (none)
+[2026-12-26 18:27:22.872] [info] [cheetah_dot.cc:475] 1@4x16x8 => 4x16x8 Recv 0.601 MiB, Response 0.369 MiB Pack 0 ms (none)
+[2026-12-26 18:27:22.884] [info] [cheetah_dot.cc:475] 1@4x16x8 => 4x16x8 Recv 0.601 MiB, Response 0.369 MiB Pack 0 ms (none)
+[2026-12-26 18:27:24.167] [info] [cheetah_dot.cc:475] 1@4x8x16 => 4x8x16 Recv 0.601 MiB, Response 0.37 MiB Pack 0 ms (none)
+[2026-12-26 18:27:24.177] [info] [cheetah_dot.cc:475] 1@4x8x16 => 4x8x16 Recv 0.971 MiB, Response 0.37 MiB Pack 0 ms (none)
+REC g2/e18_spu_block {"link": "unshaped", "test_index": 3, "field": "FM128", "online_time_s": 4.119386519974796, "wire_bytes": 165980503, "client_cpu_s": 4.548461379000001, "server_cpu_s": 4.210263513000001, "client_peak_rss_gb": 1.14942, "block_max_error": 0.04189149459625696, "block_mae": 0.009505094006999917, "block_mse": 0.00016162598525237094, "block_cosine": 0.9999984537089192, "pred": 7, "pred_float": 7, "label
+[2026-12-26 18:27:25.981] [info] [cheetah_mul.cc:335] CheetahMul uses 4 modulus for 64 bit input over 64 bit ring
+[2026-12-26 18:27:25.985] [info] [thread_pool.cc:30] Create a fixed thread pool with size 255
+[2026-12-26 18:27:25.985] [info] [cheetah_mul.cc:335] CheetahMul uses 4 modulus for 64 bit input over 64 bit ring
+[2026-12-26 18:27:25.989] [info] [thread_pool.cc:30] Create a fixed thread pool with size 255
+[2026-12-26 18:27:26.754] [info] [cheetah_dot.cc:310] CheetahDot uses 3@2 modulus 8192 degree for 64 bit ring (packing=enabled)
+[2026-12-26 18:27:26.760] [info] [cheetah_dot.cc:475] 1@4x16x16 => 4x16x16 Recv 0.176 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:27:26.763] [info] [cheetah_dot.cc:475] 1@4x16x16 => 4x16x16 Recv 0.176 MiB, Response 0.123 MiB Pack 0 ms (none)
+[2026-12-26 18:27:26.770] [info] [cheetah_dot.cc:475] 1@16x16x4 => 16x16x4 Recv 0.176 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:27:26.771] [info] [cheetah_dot.cc:475] 1@16x16x4 => 16x16x4 Recv 0.176 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:27:26.779] [info] [cheetah_dot.cc:475] 1@4x16x4 => 4x16x4 Recv 0.176 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:27:26.782] [info] [cheetah_dot.cc:475] 1@4x16x4 => 4x16x4 Recv 0.298 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:27:27.805] [info] [cheetah_dot.cc:475] 1@4x16x16 => 4x16x16 Recv 0.176 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:27:27.811] [info] [cheetah_dot.cc:475] 1@4x16x16 => 4x16x16 Recv 0.299 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:27:27.818] [info] [cheetah_dot.cc:475] 1@4x4x16 => 4x4x16 Recv 0.176 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:27:27.822] [info] [cheetah_dot.cc:475] 1@4x4x16 => 4x4x16 Recv 0.176 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:27:27.833] [info] [cheetah_dot.cc:475] 1@4x16x16 => 4x16x16 Recv 0.176 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:27:27.834] [info] [cheetah_dot.cc:475] 1@4x16x16 => 4x16x16 Recv 0.176 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:27:27.856] [info] [cheetah_dot.cc:475] 1@4x16x8 => 4x16x8 Recv 0.176 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:27:27.862] [info] [cheetah_dot.cc:475] 1@4x16x8 => 4x16x8 Recv 0.298 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:27:29.027] [info] [cheetah_dot.cc:475] 1@4x8x16 => 4x8x16 Recv 0.176 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:27:29.031] [info] [cheetah_dot.cc:475] 1@4x8x16 => 4x8x16 Recv 0.176 MiB, Response 0.122 MiB Pack 0 ms (none)
+REC g2/e18_spu_block {"link": "unshaped", "test_index": 4, "field": "FM64", "online_time_s": 3.200101153983269, "wire_bytes": 50680297, "client_cpu_s": 3.0539950030000003, "server_cpu_s": 2.7611589220000003, "client_peak_rss_gb": 0.74186, "block_max_error": 0.025384558029459825, "block_mae": 0.004728050841880971, "block_mse": 4.134717658502965e-05, "block_cosine": 0.99999924624785, "pred": 7, "pred_float": 7, "label":
+[2026-12-26 18:27:30.623] [info] [cheetah_mul.cc:335] CheetahMul uses 7 modulus for 128 bit input over 128 bit ring
+[2026-12-26 18:27:30.625] [info] [cheetah_mul.cc:335] CheetahMul uses 7 modulus for 128 bit input over 128 bit ring
+[2026-12-26 18:27:30.628] [info] [thread_pool.cc:30] Create a fixed thread pool with size 255
+[2026-12-26 18:27:30.630] [info] [thread_pool.cc:30] Create a fixed thread pool with size 255
+[2026-12-26 18:27:31.910] [info] [cheetah_dot.cc:310] CheetahDot uses 5@3 modulus 16384 degree for 128 bit ring (packing=enabled)
+[2026-12-26 18:27:31.924] [info] [cheetah_dot.cc:475] 1@4x16x16 => 4x16x16 Recv 0.601 MiB, Response 0.37 MiB Pack 0 ms (none)
+[2026-12-26 18:27:31.933] [info] [cheetah_dot.cc:475] 1@4x16x16 => 4x16x16 Recv 0.971 MiB, Response 0.37 MiB Pack 0 ms (none)
+[2026-12-26 18:27:31.953] [info] [cheetah_dot.cc:475] 1@16x16x4 => 16x16x4 Recv 0.601 MiB, Response 0.37 MiB Pack 0 ms (none)
+[2026-12-26 18:27:31.959] [info] [cheetah_dot.cc:475] 1@16x16x4 => 16x16x4 Recv 0.601 MiB, Response 0.37 MiB Pack 0 ms (none)
+[2026-12-26 18:27:31.978] [info] [cheetah_dot.cc:475] 1@4x16x4 => 4x16x4 Recv 0.601 MiB, Response 0.369 MiB Pack 0 ms (none)
+[2026-12-26 18:27:31.981] [info] [cheetah_dot.cc:475] 1@4x16x4 => 4x16x4 Recv 0.601 MiB, Response 0.369 MiB Pack 0 ms (none)
+[2026-12-26 18:27:33.034] [info] [cheetah_dot.cc:475] 1@4x16x16 => 4x16x16 Recv 0.601 MiB, Response 0.37 MiB Pack 0 ms (none)
+[2026-12-26 18:27:33.058] [info] [cheetah_dot.cc:475] 1@4x16x16 => 4x16x16 Recv 0.971 MiB, Response 0.37 MiB Pack 0 ms (none)
+[2026-12-26 18:27:33.101] [info] [cheetah_dot.cc:475] 1@4x4x16 => 4x4x16 Recv 0.601 MiB, Response 0.37 MiB Pack 0 ms (none)
+[2026-12-26 18:27:33.127] [info] [cheetah_dot.cc:475] 1@4x4x16 => 4x4x16 Recv 0.971 MiB, Response 0.37 MiB Pack 0 ms (none)
+[2026-12-26 18:27:33.169] [info] [cheetah_dot.cc:475] 1@4x16x16 => 4x16x16 Recv 0.601 MiB, Response 0.37 MiB Pack 0 ms (none)
+[2026-12-26 18:27:33.195] [info] [cheetah_dot.cc:475] 1@4x16x16 => 4x16x16 Recv 0.971 MiB, Response 0.37 MiB Pack 0 ms (none)
+[2026-12-26 18:27:33.287] [info] [cheetah_dot.cc:475] 1@4x16x8 => 4x16x8 Recv 0.601 MiB, Response 0.369 MiB Pack 0 ms (none)
+[2026-12-26 18:27:33.311] [info] [cheetah_dot.cc:475] 1@4x16x8 => 4x16x8 Recv 0.601 MiB, Response 0.369 MiB Pack 0 ms (none)
+[2026-12-26 18:27:34.515] [info] [cheetah_dot.cc:475] 1@4x8x16 => 4x8x16 Recv 0.601 MiB, Response 0.37 MiB Pack 0 ms (none)
+[2026-12-26 18:27:34.526] [info] [cheetah_dot.cc:475] 1@4x8x16 => 4x8x16 Recv 0.971 MiB, Response 0.37 MiB Pack 0 ms (none)
+REC g2/e18_spu_block {"link": "unshaped", "test_index": 4, "field": "FM128", "online_time_s": 4.0822724500030745, "wire_bytes": 165977937, "client_cpu_s": 4.5611722740000005, "server_cpu_s": 4.08558, "client_peak_rss_gb": 1.169244, "block_max_error": 0.02198280174283873, "block_mae": 0.0054784886842033425, "block_mse": 5.058299747718325e-05, "block_cosine": 0.9999991246410329, "pred": 7, "pred_float": 7, "label": 7, "
+[2026-12-26 18:27:36.271] [info] [cheetah_mul.cc:335] CheetahMul uses 4 modulus for 64 bit input over 64 bit ring
+[2026-12-26 18:27:36.272] [info] [cheetah_mul.cc:335] CheetahMul uses 4 modulus for 64 bit input over 64 bit ring
+[2026-12-26 18:27:36.274] [info] [thread_pool.cc:30] Create a fixed thread pool with size 255
+[2026-12-26 18:27:36.275] [info] [thread_pool.cc:30] Create a fixed thread pool with size 255
+[2026-12-26 18:27:37.054] [info] [cheetah_dot.cc:310] CheetahDot uses 3@2 modulus 8192 degree for 64 bit ring (packing=enabled)
+[2026-12-26 18:27:37.060] [info] [cheetah_dot.cc:475] 1@4x16x16 => 4x16x16 Recv 0.176 MiB, Response 0.123 MiB Pack 0 ms (none)
+[2026-12-26 18:27:37.062] [info] [cheetah_dot.cc:475] 1@4x16x16 => 4x16x16 Recv 0.176 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:27:37.069] [info] [cheetah_dot.cc:475] 1@16x16x4 => 16x16x4 Recv 0.176 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:27:37.069] [info] [cheetah_dot.cc:475] 1@16x16x4 => 16x16x4 Recv 0.176 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:27:37.077] [info] [cheetah_dot.cc:475] 1@4x16x4 => 4x16x4 Recv 0.176 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:27:37.080] [info] [cheetah_dot.cc:475] 1@4x16x4 => 4x16x4 Recv 0.176 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:27:38.113] [info] [cheetah_dot.cc:475] 1@4x16x16 => 4x16x16 Recv 0.176 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:27:38.117] [info] [cheetah_dot.cc:475] 1@4x16x16 => 4x16x16 Recv 0.299 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:27:38.162] [info] [cheetah_dot.cc:475] 1@4x4x16 => 4x4x16 Recv 0.176 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:27:38.171] [info] [cheetah_dot.cc:475] 1@4x4x16 => 4x4x16 Recv 0.299 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:27:38.180] [info] [cheetah_dot.cc:475] 1@4x16x16 => 4x16x16 Recv 0.176 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:27:38.184] [info] [cheetah_dot.cc:475] 1@4x16x16 => 4x16x16 Recv 0.176 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:27:38.208] [info] [cheetah_dot.cc:475] 1@4x16x8 => 4x16x8 Recv 0.176 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:27:38.214] [info] [cheetah_dot.cc:475] 1@4x16x8 => 4x16x8 Recv 0.298 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:27:39.407] [info] [cheetah_dot.cc:475] 1@4x8x16 => 4x8x16 Recv 0.176 MiB, Response 0.122 MiB Pack 0 ms (none)
+[2026-12-26 18:27:39.414] [info] [cheetah_dot.cc:475] 1@4x8x16 => 4x8x16 Recv 0.176 MiB, Response 0.122 MiB Pack 0 ms (none)
+REC g2/e18_spu_block {"link": "unshaped", "test_index": 5, "field": "FM64", "online_time_s": 3.2925660210021306, "wire_bytes": 50682611, "client_cpu_s": 3.518734478, "server_cpu_s": 2.8282914339999996, "client_peak_rss_gb": 0.722308, "block_max_error": 0.02252593992170837, "block_mae": 0.005924005731491512, "block_mse": 6.453244743550038e-05, "block_cosine": 0.9999995548013814, "pred": 3, "pred_float": 3, "label": 3, 
+[2026-12-26 18:27:41.092] [info] [cheetah_mul.cc:335] CheetahMul uses 7 modulus for 128 bit input over 128 bit ring
+[2026-12-26 18:27:41.094] [info] [cheetah_mul.cc:335] CheetahMul uses 7 modulus for 128 bit input over 128 bit ring
+[2026-12-26 18:27:41.097] [info] [thread_pool.cc:30] Create a fixed thread pool with size 255
+[2026-12-26 18:27:41.100] [info] [thread_pool.cc:30] Create a fixed thread pool with size 255
+[2026-12-26 18:27:42.404] [info] [cheetah_dot.cc:310] CheetahDot uses 5@3 modulus 16384 degree for 128 bit ring (packing=enabled)
+[2026-12-26 18:27:42.422] [info] [cheetah_dot.cc:475] 1@4x16x16 => 4x16x16 Recv 0.601 MiB, Response 0.37 MiB Pack 0 ms (none)
+[2026-12-26 18:27:42.426] [info] [cheetah_dot.cc:475] 1@4x16x16 => 4x16x16 Recv 0.601 MiB, Response 0.37 MiB Pack 0 ms (none)
+[2026-12-26 18:27:42.446] [info] [cheetah_dot.cc:475] 1@16x16x4 => 16x16x4 Recv 0.601 MiB, Response 0.37 MiB Pack 0 ms (none)
+[2026-12-26 18:27:42.446] [info] [cheetah_dot.cc:475] 1@16x16x4 => 16x16x4 Recv 0.601 MiB, Response 0.37 MiB Pack 0 ms (none)
+[2026-12-26 18:27:42.466] [info] [cheetah_dot.cc:475] 1@4x16x4 => 4x16x4 Recv 0.601 MiB, Response 0.369 MiB Pack 0 ms (none)
+[2026-12-26 18:27:42.468] [info] [cheetah_dot.cc:475] 1@4x16x4 => 4x16x4 Recv 0.601 MiB, Response 0.369 MiB Pack 0 ms (none)
+[2026-12-26 18:27:43.534] [info] [cheetah_dot.cc:475] 1@4x16x16 => 4x16x16 Recv 0.601 MiB, Response 0.37 MiB Pack 0 ms (none)
+[2026-12-26 18:27:43.539] [info] [cheetah_dot.cc:475] 1@4x16x16 => 4x16x16 Recv 0.601 MiB, Response 0.37 MiB Pack 0 ms (none)
+[2026-12-26 18:27:43.563] [info] [cheetah_dot.cc:475] 1@4x4x16 => 4x4x16 Recv 0.601 MiB, Response 0.37 MiB Pack 0 ms (none)
+[2026-12-26 18:27:43.573] [info] [cheetah_dot.cc:475] 1@4x4x16 => 4x4x16 Recv 0.971 MiB, Response 0.37 MiB Pack 0 ms (none)
+[2026-12-26 18:27:43.598] [info] [cheetah_dot.cc:475] 1@4x16x16 => 4x16x16 Recv 0.601 MiB, Response 0.37 MiB Pack 0 ms (none)
+[2026-12-26 18:27:43.610] [info] [cheetah_dot.cc:475] 1@4x16x16 => 4x16x16 Recv 0.971 MiB, Response 0.37 MiB Pack 0 ms (none)
+[2026-12-26 18:27:43.686] [info] [cheetah_dot.cc:475] 1@4x16x8 => 4x16x8 Recv 0.601 MiB, Response 0.369 MiB Pack 0 ms (none)
+[2026-12-26 18:27:43.711] [info] [cheetah_dot.cc:475] 1@4x16x8 => 4x16x8 Recv 0.97 MiB, Response 0.369 MiB Pack 0 ms (none)
+[2026-12-26 18:27:44.949] [info] [cheetah_dot.cc:475] 1@4x8x16 => 4x8x16 Recv 0.601 MiB, Response 0.37 MiB Pack 0 ms (none)
+[2026-12-26 18:27:44.952] [info] [cheetah_dot.cc:475] 1@4x8x16 => 4x8x16 Recv 0.601 MiB, Response 0.37 MiB Pack 0 ms (none)
+REC g2/e18_spu_block {"link": "unshaped", "test_index": 5, "field": "FM128", "online_time_s": 4.026065983984154, "wire_bytes": 165973200, "client_cpu_s": 5.128253409999999, "server_cpu_s": 4.007813762, "client_peak_rss_gb": 1.182856, "block_max_error": 0.024059925059647824, "block_mae": 0.005754728602727503, "block_mse": 6.120498363252662e-05, "block_cosine": 0.9999996406117175, "pred": 3, "pred_float": 3, "label": 3,

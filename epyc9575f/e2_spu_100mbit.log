@@ -1,0 +1,101 @@
+An NVIDIA GPU may be present on this machine, but a CUDA-enabled jaxlib is not installed. Falling back to cpu.
+[2026-12-26 17:37:24.226] [info] [cheetah_mul.cc:335] CheetahMul uses 4 modulus for 64 bit input over 64 bit ring
+[2026-12-26 17:37:24.230] [info] [thread_pool.cc:30] Create a fixed thread pool with size 255
+[2026-12-26 17:37:24.253] [info] [cheetah_mul.cc:335] CheetahMul uses 4 modulus for 64 bit input over 64 bit ring
+[2026-12-26 17:37:24.256] [info] [thread_pool.cc:30] Create a fixed thread pool with size 255
+REC e2_twoparty {"system": "SPU 0.9.5 CHEETAH", "link": "100mbit", "op": "GELU", "field": "FM64", "elements": 8, "online_time_s": 2.532474147999892, "wire_bytes": 15649239, "precision_bits": 15.683099332808027, "max_abs_error": 5.197366419975951e-05, "meta": {}, "time": "2026-12-26 17:37:26", "script_sha256": "0a1acd8f29b53169"}
+[2026-12-26 17:37:28.184] [info] [cheetah_mul.cc:335] CheetahMul uses 7 modulus for 128 bit input over 128 bit ring
+[2026-12-26 17:37:28.189] [info] [thread_pool.cc:30] Create a fixed thread pool with size 255
+[2026-12-26 17:37:28.200] [info] [cheetah_mul.cc:335] CheetahMul uses 7 modulus for 128 bit input over 128 bit ring
+[2026-12-26 17:37:28.206] [info] [thread_pool.cc:30] Create a fixed thread pool with size 255
+REC e2_twoparty {"system": "SPU 0.9.5 CHEETAH", "link": "100mbit", "op": "GELU", "field": "FM128", "elements": 8, "online_time_s": 3.3294493310095277, "wire_bytes": 25162560, "precision_bits": 15.895683367175975, "max_abs_error": 4.638572875206664e-05, "meta": {}, "time": "2026-12-26 17:37:31", "script_sha256": "0a1acd8f29b53169"}
+[2026-12-26 17:37:32.775] [info] [cheetah_mul.cc:335] CheetahMul uses 4 modulus for 64 bit input over 64 bit ring
+[2026-12-26 17:37:32.779] [info] [thread_pool.cc:30] Create a fixed thread pool with size 255
+[2026-12-26 17:37:32.802] [info] [cheetah_mul.cc:335] CheetahMul uses 4 modulus for 64 bit input over 64 bit ring
+[2026-12-26 17:37:32.805] [info] [thread_pool.cc:30] Create a fixed thread pool with size 255
+REC e2_twoparty {"system": "SPU 0.9.5 CHEETAH", "link": "100mbit", "op": "SiLU", "field": "FM64", "elements": 8, "online_time_s": 2.2732481910206843, "wire_bytes": 14378327, "precision_bits": 9.941636813171717, "max_abs_error": 0.002463929924754818, "meta": {}, "time": "2026-12-26 17:37:35", "script_sha256": "0a1acd8f29b53169"}
+[2026-12-26 17:37:36.301] [info] [cheetah_mul.cc:335] CheetahMul uses 7 modulus for 128 bit input over 128 bit ring
+[2026-12-26 17:37:36.305] [info] [thread_pool.cc:30] Create a fixed thread pool with size 255
+[2026-12-26 17:37:36.315] [info] [cheetah_mul.cc:335] CheetahMul uses 7 modulus for 128 bit input over 128 bit ring
+[2026-12-26 17:37:36.320] [info] [thread_pool.cc:30] Create a fixed thread pool with size 255
+REC e2_twoparty {"system": "SPU 0.9.5 CHEETAH", "link": "100mbit", "op": "SiLU", "field": "FM128", "elements": 8, "online_time_s": 2.9817776740237605, "wire_bytes": 22991841, "precision_bits": 9.88600370575845, "max_abs_error": 0.002367072376994808, "meta": {}, "time": "2026-12-26 17:37:39", "script_sha256": "0a1acd8f29b53169"}
+[2026-12-26 17:37:40.534] [info] [cheetah_mul.cc:335] CheetahMul uses 4 modulus for 64 bit input over 64 bit ring
+[2026-12-26 17:37:40.537] [info] [thread_pool.cc:30] Create a fixed thread pool with size 255
+[2026-12-26 17:37:40.563] [info] [cheetah_mul.cc:335] CheetahMul uses 4 modulus for 64 bit input over 64 bit ring
+[2026-12-26 17:37:40.566] [info] [thread_pool.cc:30] Create a fixed thread pool with size 255
+REC e2_twoparty {"system": "SPU 0.9.5 CHEETAH", "link": "100mbit", "op": "1/x[0.01,10]", "field": "FM64", "elements": 8, "online_time_s": 0.9669682120147627, "wire_bytes": 5205660, "precision_bits": 17.883496114598085, "max_abs_error": 7.262685175313255e-06, "meta": {"range": [0.01, 10.0]}, "time": "2026-12-26 17:37:41", "script_sha256": "0a1acd8f29b53169"}
+[2026-12-26 17:37:42.737] [info] [cheetah_mul.cc:335] CheetahMul uses 7 modulus for 128 bit input over 128 bit ring
+[2026-12-26 17:37:42.741] [info] [thread_pool.cc:30] Create a fixed thread pool with size 255
+[2026-12-26 17:37:42.754] [info] [cheetah_mul.cc:335] CheetahMul uses 7 modulus for 128 bit input over 128 bit ring
+[2026-12-26 17:37:42.760] [info] [thread_pool.cc:30] Create a fixed thread pool with size 255
+REC e2_twoparty {"system": "SPU 0.9.5 CHEETAH", "link": "100mbit", "op": "1/x[0.01,10]", "field": "FM128", "elements": 8, "online_time_s": 1.1787281130091287, "wire_bytes": 6942577, "precision_bits": 18.84726823465251, "max_abs_error": 4.759290094746849e-06, "meta": {"range": [0.01, 10.0]}, "time": "2026-12-26 17:37:43", "script_sha256": "0a1acd8f29b53169"}
+[2026-12-26 17:37:45.137] [info] [cheetah_mul.cc:335] CheetahMul uses 4 modulus for 64 bit input over 64 bit ring
+[2026-12-26 17:37:45.142] [info] [thread_pool.cc:30] Create a fixed thread pool with size 255
+[2026-12-26 17:37:45.158] [info] [cheetah_mul.cc:335] CheetahMul uses 4 modulus for 64 bit input over 64 bit ring
+[2026-12-26 17:37:45.161] [info] [thread_pool.cc:30] Create a fixed thread pool with size 255
+REC e2_twoparty {"system": "SPU 0.9.5 CHEETAH", "link": "100mbit", "op": "1/x[0.01,100]", "field": "FM64", "elements": 8, "online_time_s": 1.0480246220249683, "wire_bytes": 5205680, "precision_bits": 18.434943402773374, "max_abs_error": 5.776523374717568e-06, "meta": {"range": [0.01, 100.0]}, "time": "2026-12-26 17:37:46", "script_sha256": "0a1acd8f29b53169"}
+[2026-12-26 17:37:47.397] [info] [cheetah_mul.cc:335] CheetahMul uses 7 modulus for 128 bit input over 128 bit ring
+[2026-12-26 17:37:47.402] [info] [thread_pool.cc:30] Create a fixed thread pool with size 255
+[2026-12-26 17:37:47.411] [info] [cheetah_mul.cc:335] CheetahMul uses 7 modulus for 128 bit input over 128 bit ring
+[2026-12-26 17:37:47.415] [info] [thread_pool.cc:30] Create a fixed thread pool with size 255
+REC e2_twoparty {"system": "SPU 0.9.5 CHEETAH", "link": "100mbit", "op": "1/x[0.01,100]", "field": "FM128", "elements": 8, "online_time_s": 1.1657505329931155, "wire_bytes": 6942247, "precision_bits": 22.84773859006657, "max_abs_error": 2.930920967696149e-07, "meta": {"range": [0.01, 100.0]}, "time": "2026-12-26 17:37:48", "script_sha256": "0a1acd8f29b53169"}
+[2026-12-26 17:37:50.330] [info] [cheetah_mul.cc:335] CheetahMul uses 4 modulus for 64 bit input over 64 bit ring
+[2026-12-26 17:37:50.333] [info] [thread_pool.cc:30] Create a fixed thread pool with size 255
+[2026-12-26 17:37:50.345] [info] [cheetah_mul.cc:335] CheetahMul uses 4 modulus for 64 bit input over 64 bit ring
+[2026-12-26 17:37:50.348] [info] [thread_pool.cc:30] Create a fixed thread pool with size 255
+REC e2_twoparty {"system": "SPU 0.9.5 CHEETAH", "link": "100mbit", "op": "1/sqrt(x)[0.01,10]", "field": "FM64", "elements": 8, "online_time_s": 0.79720739799086, "wire_bytes": 4050615, "precision_bits": 13.460833836550288, "max_abs_error": 0.00015421452179498196, "meta": {"range": [0.01, 10.0]}, "time": "2026-12-26 17:37:50", "script_sha256": "0a1acd8f29b53169"}
+[2026-12-26 17:37:52.394] [info] [cheetah_mul.cc:335] CheetahMul uses 7 modulus for 128 bit input over 128 bit ring
+[2026-12-26 17:37:52.399] [info] [thread_pool.cc:30] Create a fixed thread pool with size 255
+[2026-12-26 17:37:52.399] [info] [cheetah_mul.cc:335] CheetahMul uses 7 modulus for 128 bit input over 128 bit ring
+[2026-12-26 17:37:52.406] [info] [thread_pool.cc:30] Create a fixed thread pool with size 255
+REC e2_twoparty {"system": "SPU 0.9.5 CHEETAH", "link": "100mbit", "op": "1/sqrt(x)[0.01,10]", "field": "FM128", "elements": 8, "online_time_s": 0.9136696050118189, "wire_bytes": 4925933, "precision_bits": 15.01056261308467, "max_abs_error": 5.401911392755032e-05, "meta": {"range": [0.01, 10.0]}, "time": "2026-12-26 17:37:52", "script_sha256": "0a1acd8f29b53169"}
+[2026-12-26 17:37:54.596] [info] [cheetah_mul.cc:335] CheetahMul uses 4 modulus for 64 bit input over 64 bit ring
+[2026-12-26 17:37:54.599] [info] [thread_pool.cc:30] Create a fixed thread pool with size 255
+[2026-12-26 17:37:54.624] [info] [cheetah_mul.cc:335] CheetahMul uses 4 modulus for 64 bit input over 64 bit ring
+[2026-12-26 17:37:54.627] [info] [thread_pool.cc:30] Create a fixed thread pool with size 255
+REC e2_twoparty {"system": "SPU 0.9.5 CHEETAH", "link": "100mbit", "op": "1/sqrt(x)[0.01,100]", "field": "FM64", "elements": 8, "online_time_s": 0.8462977729795966, "wire_bytes": 4050343, "precision_bits": 15.367991081679127, "max_abs_error": 4.6667402699041016e-05, "meta": {"range": [0.01, 100.0]}, "time": "2026-12-26 17:37:54", "script_sha256": "0a1acd8f29b53169"}
+[2026-12-26 17:37:56.738] [info] [cheetah_mul.cc:335] CheetahMul uses 7 modulus for 128 bit input over 128 bit ring
+[2026-12-26 17:37:56.742] [info] [thread_pool.cc:30] Create a fixed thread pool with size 255
+[2026-12-26 17:37:56.764] [info] [cheetah_mul.cc:335] CheetahMul uses 7 modulus for 128 bit input over 128 bit ring
+[2026-12-26 17:37:56.769] [info] [thread_pool.cc:30] Create a fixed thread pool with size 255
+REC e2_twoparty {"system": "SPU 0.9.5 CHEETAH", "link": "100mbit", "op": "1/sqrt(x)[0.01,100]", "field": "FM128", "elements": 8, "online_time_s": 0.952464568981668, "wire_bytes": 4925450, "precision_bits": 17.129519033550128, "max_abs_error": 1.2890654163127957e-05, "meta": {"range": [0.01, 100.0]}, "time": "2026-12-26 17:37:57", "script_sha256": "0a1acd8f29b53169"}
+[2026-12-26 17:37:58.759] [info] [cheetah_mul.cc:335] CheetahMul uses 4 modulus for 64 bit input over 64 bit ring
+[2026-12-26 17:37:58.764] [info] [thread_pool.cc:30] Create a fixed thread pool with size 255
+[2026-12-26 17:37:58.787] [info] [cheetah_mul.cc:335] CheetahMul uses 4 modulus for 64 bit input over 64 bit ring
+[2026-12-26 17:37:58.790] [info] [thread_pool.cc:30] Create a fixed thread pool with size 255
+REC e2_twoparty {"system": "SPU 0.9.5 CHEETAH", "link": "100mbit", "op": "softmax-n64", "field": "FM64", "elements": 64, "online_time_s": 2.3053169380000327, "wire_bytes": 14532266, "precision_bits": 12.663613530710771, "max_abs_error": 0.0007416885828350206, "meta": {"n": 64, "R": 8}, "time": "2026-12-26 17:38:00", "script_sha256": "0a1acd8f29b53169"}
+[2026-12-26 17:38:02.633] [info] [cheetah_mul.cc:335] CheetahMul uses 7 modulus for 128 bit input over 128 bit ring
+[2026-12-26 17:38:02.638] [info] [thread_pool.cc:30] Create a fixed thread pool with size 255
+[2026-12-26 17:38:02.664] [info] [cheetah_mul.cc:335] CheetahMul uses 7 modulus for 128 bit input over 128 bit ring
+[2026-12-26 17:38:02.672] [info] [thread_pool.cc:30] Create a fixed thread pool with size 255
+REC e2_twoparty {"system": "SPU 0.9.5 CHEETAH", "link": "100mbit", "op": "softmax-n64", "field": "FM128", "elements": 64, "online_time_s": 3.148037295002723, "wire_bytes": 23264071, "precision_bits": 12.662728144465124, "max_abs_error": 0.0006530564760540147, "meta": {"n": 64, "R": 8}, "time": "2026-12-26 17:38:05", "script_sha256": "0a1acd8f29b53169"}
+[2026-12-26 17:38:07.075] [info] [cheetah_mul.cc:335] CheetahMul uses 4 modulus for 64 bit input over 64 bit ring
+[2026-12-26 17:38:07.081] [info] [thread_pool.cc:30] Create a fixed thread pool with size 255
+[2026-12-26 17:38:07.091] [info] [cheetah_mul.cc:335] CheetahMul uses 4 modulus for 64 bit input over 64 bit ring
+[2026-12-26 17:38:07.097] [info] [thread_pool.cc:30] Create a fixed thread pool with size 255
+REC e2_twoparty {"system": "SPU 0.9.5 CHEETAH", "link": "100mbit", "op": "softmax-n512", "field": "FM64", "elements": 512, "online_time_s": 2.4367560500104446, "wire_bytes": 15140365, "precision_bits": 15.752058882191784, "max_abs_error": 9.390208360356145e-05, "meta": {"n": 512, "R": 8}, "time": "2026-12-26 17:38:08", "script_sha256": "0a1acd8f29b53169"}
+[2026-12-26 17:38:10.820] [info] [cheetah_mul.cc:335] CheetahMul uses 7 modulus for 128 bit input over 128 bit ring
+[2026-12-26 17:38:10.825] [info] [thread_pool.cc:30] Create a fixed thread pool with size 255
+[2026-12-26 17:38:10.836] [info] [cheetah_mul.cc:335] CheetahMul uses 7 modulus for 128 bit input over 128 bit ring
+[2026-12-26 17:38:10.840] [info] [thread_pool.cc:30] Create a fixed thread pool with size 255
+REC e2_twoparty {"system": "SPU 0.9.5 CHEETAH", "link": "100mbit", "op": "softmax-n512", "field": "FM128", "elements": 512, "online_time_s": 3.247355202009203, "wire_bytes": 24650872, "precision_bits": 15.818483815795258, "max_abs_error": 7.016453382176213e-05, "meta": {"n": 512, "R": 8}, "time": "2026-12-26 17:38:13", "script_sha256": "0a1acd8f29b53169"}
+[2026-12-26 17:38:14.558] [info] [cheetah_mul.cc:335] CheetahMul uses 4 modulus for 64 bit input over 64 bit ring
+[2026-12-26 17:38:14.561] [info] [thread_pool.cc:30] Create a fixed thread pool with size 255
+[2026-12-26 17:38:14.586] [info] [cheetah_mul.cc:335] CheetahMul uses 4 modulus for 64 bit input over 64 bit ring
+[2026-12-26 17:38:14.589] [info] [thread_pool.cc:30] Create a fixed thread pool with size 255
+REC e2_twoparty {"system": "SPU 0.9.5 CHEETAH", "link": "100mbit", "op": "RMSNorm-d768", "field": "FM64", "elements": 768, "online_time_s": 0.6569297559908591, "wire_bytes": 3546247, "precision_bits": 11.291820632496343, "max_abs_error": 0.0016581967136017894, "meta": {"d": 768, "variance": 39.3894977105476}, "time": "2026-12-26 17:38:15", "script_sha256": "0a1acd8f29b53169"}
+[2026-12-26 17:38:16.555] [info] [cheetah_mul.cc:335] CheetahMul uses 7 modulus for 128 bit input over 128 bit ring
+[2026-12-26 17:38:16.559] [info] [thread_pool.cc:30] Create a fixed thread pool with size 255
+[2026-12-26 17:38:16.569] [info] [cheetah_mul.cc:335] CheetahMul uses 7 modulus for 128 bit input over 128 bit ring
+[2026-12-26 17:38:16.574] [info] [thread_pool.cc:30] Create a fixed thread pool with size 255
+REC e2_twoparty {"system": "SPU 0.9.5 CHEETAH", "link": "100mbit", "op": "RMSNorm-d768", "field": "FM128", "elements": 768, "online_time_s": 0.9774733340018429, "wire_bytes": 5065596, "precision_bits": 14.50666422659198, "max_abs_error": 0.00017810318263844493, "meta": {"d": 768, "variance": 39.3894977105476}, "time": "2026-12-26 17:38:17", "script_sha256": "0a1acd8f29b53169"}
+[2026-12-26 17:38:18.914] [info] [cheetah_mul.cc:335] CheetahMul uses 4 modulus for 64 bit input over 64 bit ring
+[2026-12-26 17:38:18.917] [info] [thread_pool.cc:30] Create a fixed thread pool with size 255
+[2026-12-26 17:38:18.942] [info] [cheetah_mul.cc:335] CheetahMul uses 4 modulus for 64 bit input over 64 bit ring
+[2026-12-26 17:38:18.945] [info] [thread_pool.cc:30] Create a fixed thread pool with size 255
+REC e2_twoparty {"system": "SPU 0.9.5 CHEETAH", "link": "100mbit", "op": "LayerNorm-d768", "field": "FM64", "elements": 768, "online_time_s": 0.6195922229962889, "wire_bytes": 3545912, "precision_bits": 11.367326310246401, "max_abs_error": 0.0015229053150216387, "meta": {"d": 768, "variance": 39.3894977105476}, "time": "2026-12-26 17:38:19", "script_sha256": "0a1acd8f29b53169"}
+[2026-12-26 17:38:20.866] [info] [cheetah_mul.cc:335] CheetahMul uses 7 modulus for 128 bit input over 128 bit ring
+[2026-12-26 17:38:20.871] [info] [thread_pool.cc:30] Create a fixed thread pool with size 255
+[2026-12-26 17:38:20.881] [info] [cheetah_mul.cc:335] CheetahMul uses 7 modulus for 128 bit input over 128 bit ring
+[2026-12-26 17:38:20.885] [info] [thread_pool.cc:30] Create a fixed thread pool with size 255
+REC e2_twoparty {"system": "SPU 0.9.5 CHEETAH", "link": "100mbit", "op": "LayerNorm-d768", "field": "FM128", "elements": 768, "online_time_s": 0.9545309339882806, "wire_bytes": 5067153, "precision_bits": 14.547721085093295, "max_abs_error": 0.00017558864249789252, "meta": {"d": 768, "variance": 39.3894977105476}, "time": "2026-12-26 17:38:21", "script_sha256": "0a1acd8f29b53169"}

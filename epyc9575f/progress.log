@@ -1,0 +1,219 @@
+12-26 14:32:30 probe_mask: start
+12-26 14:32:33 probe_mask: OK (3 s)
+12-26 14:32:33 c4_decoder: start
+12-26 14:32:55 c4_decoder: OK (22 s)
+12-26 14:32:55 c2_index: start
+12-26 14:32:57 c2_index: OK (2 s)
+12-26 14:32:57 t9: start
+12-26 14:42:16 t9: OK (559 s)
+12-26 14:42:17 t9_fast: start
+12-26 14:46:41 t9_fast: OK (264 s)
+12-26 14:46:41 t10: start
+12-26 14:51:04 t10: OK (263 s)
+12-26 14:51:04 t6_d768: start
+12-26 14:57:09 t6_d768: OK (366 s)
+12-26 14:57:09 t9_rep: start
+12-26 15:09:21 t9_rep: OK (731 s)
+12-26 15:09:21 t10_rep: start
+12-26 15:14:07 t10_rep: OK (286 s)
+12-26 15:14:07 t9_chunk16: start
+12-26 15:23:44 t9_chunk16: OK (577 s)
+12-26 15:23:45 t10_chunk16: start
+12-26 15:27:18 t10_chunk16: OK (214 s)
+12-26 15:27:18 t6_d2048: start
+12-26 15:31:24 t6_d2048: OK (246 s)
+12-26 15:31:24 t6_d4096: start
+12-26 15:35:29 t6_d4096: OK (244 s)
+12-26 15:35:29 t6_mean2: start
+12-26 15:37:28 t6_mean2: OK (119 s)
+12-26 15:37:28 softmax_n64: start
+12-26 15:39:22 softmax_n64: OK (114 s)
+12-26 15:39:22 softmax_n128: start
+12-26 16:04:07 softmax_n128: OK (1485 s)
+12-26 16:04:07 softmax_n512: start
+12-26 16:17:47 softmax_n512: OK (820 s)
+12-26 16:17:47 softmax_n1024: start
+12-26 16:30:28 softmax_n1024: OK (760 s)
+12-26 16:30:28 stress_run1: start
+12-26 16:32:22 stress_run1: OK (114 s)
+12-26 16:32:22 stress_run2: start
+12-26 16:35:58 stress_run2: OK (216 s)
+12-26 16:35:59 stress_run3: start
+12-26 16:39:50 stress_run3: OK (232 s)
+12-26 16:39:51 c1_exp_soft_s7: start
+12-26 16:49:58 c1_exp_soft_s7: OK (607 s)
+12-26 16:49:58 c1_exp_soft_s8: start
+12-26 17:00:10 c1_exp_soft_s8: OK (612 s)
+12-26 17:00:10 c1_rsqrt_norm_s7: start
+12-26 17:10:32 c1_rsqrt_norm_s7: OK (622 s)
+12-26 17:10:32 c1_rsqrt_norm_s8: start
+12-26 17:14:10 e1_hybrid: start
+12-26 17:17:39 e1_hybrid: OK (209 s)
+12-26 17:17:39 e1_baseline: start
+12-26 17:18:35 e1_baseline: OK (56 s)
+12-26 17:18:35 e3_rsqrt_unshaped: start
+12-26 17:19:01 e3_rsqrt_unshaped: OK (26 s)
+12-26 17:19:01 e3_gelu_unshaped: start
+12-26 17:19:34 e3_gelu_unshaped: OK (32 s)
+12-26 17:19:34 e3_rsqrt_1gbit: start
+12-26 17:20:06 e3_rsqrt_1gbit: OK (32 s)
+12-26 17:20:06 e3_gelu_1gbit: start
+12-26 17:20:46 e3_gelu_1gbit: OK (40 s)
+12-26 17:20:46 e3_rsqrt_100mbit: start
+12-26 17:22:06 e3_rsqrt_100mbit: OK (80 s)
+12-26 17:22:06 e3_gelu_100mbit: start
+12-26 17:23:42 e3_gelu_100mbit: OK (96 s)
+12-26 17:23:43 e6_boot_32768: start
+12-26 17:24:00 e6_boot_32768: OK (17 s)
+12-26 17:24:00 e7_costmodel: start
+12-26 17:24:01 e7_costmodel: OK (1 s)
+12-26 17:24:01 e4_lambda: start
+12-26 17:24:25 e4_lambda: OK (24 s)
+12-26 17:24:25 e2_spu_unshaped: start
+12-26 17:25:15 e2_spu_unshaped: OK (49 s)
+12-26 17:25:15 e10_model: start
+12-26 17:25:25 e10_model: OK (10 s)
+12-26 17:25:25 e10_encrypted_0: start
+12-26 17:33:21 e10_encrypted_0: OK (476 s)
+12-26 17:33:21 e11_norm_150_hybrid: start
+12-26 17:34:46 e11_norm_150_hybrid: OK (85 s)
+12-26 17:34:46 e11_norm_150_ckks119_t2: start
+12-26 17:34:55 e11_norm_150_ckks119_t2: OK (9 s)
+12-26 17:34:55 e11_norm_8192_hybrid: start
+12-26 17:36:22 e11_norm_8192_hybrid: OK (87 s)
+12-26 17:36:22 e11_norm_8192_ckks119_t2: start
+12-26 17:36:31 e11_norm_8192_ckks119_t2: OK (9 s)
+12-26 17:36:31 e2_spu_1gbit: start
+12-26 17:37:21 e2_spu_1gbit: OK (50 s)
+12-26 17:37:21 e2_spu_100mbit: start
+12-26 17:38:21 e2_spu_100mbit: OK (60 s)
+12-26 17:38:22 e14_block_1gbit: start
+12-26 17:47:34 e14_block_1gbit: OK (553 s)
+12-26 17:47:35 e1_hybrid: already done
+12-26 17:47:35 e1_baseline: already done
+12-26 17:47:35 e3_rsqrt_unshaped: already done
+12-26 17:47:35 e3_gelu_unshaped: already done
+12-26 17:47:35 e3_rsqrt_1gbit: already done
+12-26 17:47:35 e3_gelu_1gbit: already done
+12-26 17:47:35 e3_rsqrt_100mbit: already done
+12-26 17:47:35 e3_gelu_100mbit: already done
+12-26 17:47:35 e6_boot_32768: already done
+12-26 17:47:35 e7_costmodel: already done
+12-26 17:47:35 e4_lambda: already done
+12-26 17:47:35 e2_spu_unshaped: already done
+12-26 17:47:35 e10_model: already done
+12-26 17:47:35 e10_encrypted_0: already done
+12-26 17:47:35 e11_norm_150_hybrid: already done
+12-26 17:47:35 e11_norm_150_ckks119_t2: already done
+12-26 17:47:35 e11_norm_8192_hybrid: already done
+12-26 17:47:35 e11_norm_8192_ckks119_t2: already done
+12-26 17:47:35 e2_spu_1gbit: already done
+12-26 17:47:35 e2_spu_100mbit: already done
+12-26 17:47:35 e14_block_1gbit: already done
+12-26 17:48:03 e15_lambda: start
+12-26 17:48:13 e15_lambda: OK (10 s)
+12-26 17:48:13 e19_0: start
+12-26 17:48:47 e19_0: OK (34 s)
+12-26 17:48:47 e19_1: start
+12-26 17:49:22 e19_1: OK (34 s)
+12-26 17:49:22 e19_2: start
+12-26 17:49:53 e19_2: OK (32 s)
+12-26 17:49:54 e19_3: start
+12-26 17:50:28 e19_3: OK (35 s)
+12-26 17:50:28 e19_4: start
+12-26 17:51:01 e19_4: OK (33 s)
+12-26 17:51:02 e19_5: start
+12-26 17:51:35 e19_5: OK (33 s)
+12-26 17:51:35 e19_6: start
+12-26 17:53:36 e19_6: OK (121 s)
+12-26 17:53:36 e19_8: start
+12-26 17:54:02 e19_8: OK (26 s)
+12-26 17:54:02 e19_9: start
+12-26 17:54:28 e19_9: OK (26 s)
+12-26 17:54:29 e4_formation: start
+12-26 17:54:31 e4_formation: OK (2 s)
+12-26 17:54:31 e4_noise: start
+12-26 17:54:39 e4_noise: OK (8 s)
+12-26 17:54:39 e4_distinguisher: start
+12-26 17:54:43 e4_distinguisher: OK (4 s)
+12-26 17:54:43 e4_ciphertext: start
+12-26 17:56:11 e4_ciphertext: OK (88 s)
+12-26 17:56:11 e4_fix: start
+12-26 17:57:05 e4_fix: OK (54 s)
+12-26 17:57:05 e13_security: start
+12-26 17:57:16 e13_security: OK (11 s)
+12-26 17:57:16 e17_malicious: start
+12-26 17:59:48 e17_malicious: OK (152 s)
+12-26 17:59:48 e3_malicious: start
+12-26 18:00:32 e3_malicious: OK (44 s)
+12-26 18:00:33 e6_boot_4096: start
+12-26 18:00:43 e6_boot_4096: OK (10 s)
+12-26 18:00:43 e6b_boot_0: start
+12-26 18:00:43 e6b_boot_0: OK (0 s)
+12-26 18:00:44 e6b_boot_1: start
+12-26 18:00:44 e6b_boot_1: OK (0 s)
+12-26 18:00:44 e6b_boot_2: start
+12-26 18:00:52 e6b_boot_2: OK (7 s)
+12-26 18:00:52 e6b_boot_3: start
+12-26 18:01:00 e6b_boot_3: OK (8 s)
+12-26 18:01:01 e6_sweep: start
+12-26 18:01:21 e6_sweep: OK (21 s)
+12-26 18:01:22 e14_block_100mbit: start
+12-26 18:18:36 e14_block_100mbit: OK (1034 s)
+12-26 18:18:36 e10_encrypted_1: start
+12-26 18:26:38 e10_encrypted_1: OK (482 s)
+12-26 18:26:38 e18_prepare: start
+12-26 18:26:41 e18_prepare: OK (3 s)
+12-26 18:26:41 e18_spu_unshaped: start
+12-26 18:27:45 e18_spu_unshaped: OK (63 s)
+12-26 18:27:45 e18_spu_1gbit: start
+12-26 18:28:56 e18_spu_1gbit: OK (71 s)
+12-26 18:28:57 e18_spu_100mbit: start
+12-26 18:31:25 e18_spu_100mbit: OK (148 s)
+12-26 18:31:25 e16_model: start
+12-26 18:31:30 e16_model: OK (5 s)
+12-26 18:31:30 e12_inspect: start
+12-26 18:31:34 e12_inspect: OK (4 s)
+12-26 18:31:34 e12_widths: start
+12-26 18:31:37 e12_widths: OK (3 s)
+12-26 18:31:38 e5_masked: start
+12-26 18:46:42 e5_masked: OK (905 s)
+12-26 18:46:43 e5_unmasked: start
+12-26 19:01:46 e5_unmasked: OK (903 s)
+12-26 19:01:46 e5_boundary: start
+12-26 19:11:49 e5_boundary: OK (604 s)
+12-26 19:11:50 e5_amplified_1e-2: start
+12-26 19:22:02 e5_amplified_1e-2: OK (612 s)
+12-26 19:22:02 e5_amplified_1e-2_unmasked: start
+12-26 19:33:52 e5_amplified_1e-2_unmasked: OK (710 s)
+12-26 19:33:52 e5_amplified_1e-3: start
+12-26 19:58:59 e5_amplified_1e-3: OK (1507 s)
+12-26 19:59:00 e5_amplified_1e-3_unmasked: start
+12-26 20:24:02 e5_amplified_1e-3_unmasked: OK (1502 s)
+12-26 20:24:03 e12_stages: start
+12-26 21:04:06 e12_stages: OK (2403 s)
+12-26 21:04:07 e12_coarse0_inv100: start
+12-26 21:05:57 e12_coarse0_inv100: OK (110 s)
+12-26 21:05:57 e12_coarse0_norm150: start
+12-26 21:06:31 e12_coarse0_inv100: already done
+12-26 21:06:31 e12_coarse0_norm150: start
+12-26 21:11:32 e12_coarse0_norm150: OK (301 s)
+12-26 21:11:33 e8_softmax_64: start
+12-26 21:17:19 e8_softmax_64: OK (346 s)
+12-26 21:17:19 e8_softmax_128_8: start
+12-26 21:25:36 e8_softmax_128_8: OK (497 s)
+12-26 21:25:37 e8_softmax_128_16: start
+12-26 21:34:40 e8_softmax_128_16: OK (543 s)
+12-26 21:34:40 e8_softmax_128_32: start
+12-26 21:44:52 e8_softmax_128_32: OK (611 s)
+12-26 21:44:52 e8_softmax_512_8: start
+12-26 21:52:59 e8_softmax_512_8: OK (487 s)
+12-26 21:52:59 e8_softmax_512_16: start
+12-26 22:01:30 e8_softmax_512_16: OK (511 s)
+12-26 22:01:31 e16_encrypted: start
+12-26 22:01:59 e23_fix_inv100: start
+12-26 22:05:00 e23_fix_inv100: OK (181 s)
+12-26 22:05:01 e23_fix_norm150: start
+12-26 22:07:06 e23_fix_norm150: OK (125 s)
+12-26 22:07:07 e16_encrypted: start
+12-26 22:15:05 e16_encrypted: OK (479 s)

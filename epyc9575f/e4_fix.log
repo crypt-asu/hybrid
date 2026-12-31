@@ -1,0 +1,12 @@
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+REC e4_fix {"variant": "as implemented", "precision_bits": 19.436391187164915, "time_s": 26.785762786865234, "oracle": {"elements": 8, "bad": 0}, "time": "2026-12-26 17:56:42", "script_sha256": "b93ff749e70e265c"}
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+REC e4_fix {"variant": "two-step mask", "precision_bits": 19.405049534301902, "time_s": 22.965452909469604, "oracle": {"elements": 8, "bad": 0}, "time": "2026-12-26 17:57:05", "script_sha256": "b93ff749e70e265c"}

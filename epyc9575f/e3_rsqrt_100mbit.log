@@ -1,0 +1,8 @@
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+REC e3_network {"case": "rsqrt", "link": "100mbit", "n_elements": 1, "wall_s": 24.79649571000482, "messages": [{"message": "1 masked CKKS ciphertext", "direction": "S2C", "bytes": 14682365, "seconds": 1.1933503379987087}, {"message": "2 TFHE-encrypted indices", "direction": "C2S", "bytes": 411160, "seconds": 0.033612422994337976}, {"message": "3 TFHE masked result", "direction": "S2C", "bytes": 164464, "seconds"

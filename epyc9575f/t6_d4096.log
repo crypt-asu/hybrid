@@ -1,0 +1,56 @@
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+RESULT {"table": "6", "kind": "rms", "d": 4096, "variance_range": [0.2, 150.0], "mean_in_sigma_units": 0.0, "newton_iters": 2, "repeats": 3, "cfg": {"nseg": 4, "Bp": 10, "Bc": 12, "Bo": 15}, "tfhe_p_error": 8.476250360835575e-11, "hardware": {"cpu": "AMD EPYC 9575F 64-Core Processor", "cores": 27, "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition", "concrete_on_gpu": false, "python": "3.12.3"}, "time": "2026-12-26 15:32:34", "oracle": {"elements": 3, "bad": 0}}
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+RESULT {"table": "6", "kind": "layer", "d": 4096, "variance_range": [0.2, 150.0], "mean_in_sigma_units": 0.0, "newton_iters": 2, "repeats": 3, "cfg": {"nseg": 4, "Bp": 10, "Bc": 12, "Bo": 15}, "tfhe_p_error": 8.476250360835575e-11, "hardware": {"cpu": "AMD EPYC 9575F 64-Core Processor", "cores": 27, "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition", "concrete_on_gpu": false, "python": "3.12.3"}, "time": "2026-12-26 15:33:31", "oracle": {"elements": 3, "bad": 0}}
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+RESULT {"table": "6", "kind": "rms", "d": 4096, "variance_range": [1.0, 8192.0], "mean_in_sigma_units": 0.0, "newton_iters": 2, "repeats": 3, "cfg": {"nseg": 4, "Bp": 10, "Bc": 14, "Bo": 15}, "tfhe_p_error": 8.476250360835575e-11, "hardware": {"cpu": "AMD EPYC 9575F 64-Core Processor", "cores": 27, "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition", "concrete_on_gpu": false, "python": "3.12.3"}, "time": "2026-12-26 15:34:29", "oracle": {"elements": 3, "bad": 0}}
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+RESULT {"table": "6", "kind": "layer", "d": 4096, "variance_range": [1.0, 8192.0], "mean_in_sigma_units": 0.0, "newton_iters": 2, "repeats": 3, "cfg": {"nseg": 4, "Bp": 10, "Bc": 14, "Bo": 15}, "tfhe_p_error": 8.476250360835575e-11, "hardware": {"cpu": "AMD EPYC 9575F 64-Core Processor", "cores": 27, "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition", "concrete_on_gpu": false, "python": "3.12.3"}, "time": "2026-12-26 15:35:28", "oracle": {"elements": 3, "bad": 0}}

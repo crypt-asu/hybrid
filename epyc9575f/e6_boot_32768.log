@@ -1,0 +1,1 @@
+REC e6_bootstrap {"status": "ran", "slots": 32768, "ring": 65536, "level_budget": [3, 3], "scaling_bits": 50, "first_bits": 54, "depth": 26, "levels_after": 6, "setup_s": 1.690077304840088, "bootstrap_s": 4.826615333557129, "precision_bits": 7.161570353450311, "peak_rss_gb": 13.444988, "time": "2026-12-26 17:23:59", "script_sha256": "698b00ad690aee55"}

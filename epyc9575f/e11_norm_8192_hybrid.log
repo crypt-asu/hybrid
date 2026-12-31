@@ -1,0 +1,24 @@
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+REC g2/e11_norm {"arm": "hybrid", "kind": "rms", "s2": 8192.0, "rep": 0, "degree": null, "newton": 2, "range_lo": 0.01, "ckks_depth": 15, "variance": 3629.9653561060004, "latency_s": 21.477488040924072, "client_compute_s": 0.11019957897951826, "server_tfhe_s": 20.9770681670052, "round_trips": 2, "oracle": {"elements": 1, "bad": 0}, "peak_rss_gb": 3.606528, "precision_bits": 23.082436967326636, "mae": 8.3228599449
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+REC g2/e11_norm {"arm": "hybrid", "kind": "rms", "s2": 8192.0, "rep": 1, "degree": null, "newton": 2, "range_lo": 0.01, "ckks_depth": 15, "variance": 7877.432471390221, "latency_s": 18.370808124542236, "client_compute_s": 0.11503803398227319, "server_tfhe_s": 17.81313560498529, "round_trips": 2, "oracle": {"elements": 1, "bad": 0}, "peak_rss_gb": 3.817472, "precision_bits": 22.526223796264627, "mae": 1.2385642774
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+REC g2/e11_norm {"arm": "hybrid", "kind": "layer", "s2": 8192.0, "rep": 0, "degree": null, "newton": 2, "range_lo": 0.01, "ckks_depth": 15, "variance": 3629.784115182144, "latency_s": 19.620713472366333, "client_compute_s": 0.11651680996874347, "server_tfhe_s": 18.676973755995277, "round_trips": 2, "oracle": {"elements": 1, "bad": 0}, "peak_rss_gb": 5.009408, "precision_bits": 23.047336094098885, "mae": 8.5997177
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+REC g2/e11_norm {"arm": "hybrid", "kind": "layer", "s2": 8192.0, "rep": 1, "degree": null, "newton": 2, "range_lo": 0.01, "ckks_depth": 15, "variance": 7864.425545584308, "latency_s": 19.092975616455078, "client_compute_s": 0.14895599501323886, "server_tfhe_s": 18.319691212993348, "round_trips": 2, "oracle": {"elements": 1, "bad": 0}, "peak_rss_gb": 5.013504, "precision_bits": 22.530238176086232, "mae": 1.2795918

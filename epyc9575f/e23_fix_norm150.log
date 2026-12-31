@@ -1,0 +1,29 @@
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+norm150 {'circuit': 'original', 'chunk': 1, 'server_s': [21.69001030921936, 19.11607313156128, 18.863564491271973], 'complexity': 181856325541.0, 'p_error': 8.476250360835575e-11, 'pbs': 11, 'eval_key_bytes': 551682504, 'compile_s': 1.240976095199585, 'keygen_s': 0.840172529220581}
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+WARNING: The generated random seed is not crypto secure
+norm150 {'circuit': 'fixed', 'chunk': 1, 'server_s': [19.6895751953125, 18.592024326324463, 18.209592819213867], 'complexity': 181856325541.0, 'p_error': 8.476250360835575e-11, 'pbs': 11, 'eval_key_bytes': 551682504, 'compile_s': 1.2674181461334229, 'keygen_s': 0.8552031517028809}
+REC g2/e23_fixcost {"name": "norm150", "rows": [{"circuit": "original", "chunk": 1, "server_s": [21.69001030921936, 19.11607313156128, 18.863564491271973], "complexity": 181856325541.0, "p_error": 8.476250360835575e-11, "pbs": 11, "eval_key_bytes": 551682504, "compile_s": 1.240976095199585, "keygen_s": 0.840172529220581}, {"circuit": "fixed", "chunk": 1, "server_s": [19.6895751953125, 18.592024326324463, 18.20959281
