@@ -1,0 +1,49 @@
+e8_softmax_64	0	316	e8_softmax.py 64 8 3
+e8_softmax_128_8	0	409	e8_softmax.py 128 8 3
+e19_0	0	34	e19_opcost.py '1/x[0.01,10]'
+e19_1	0	34	e19_opcost.py '1/x[0.01,100]'
+e19_2	0	35	e19_opcost.py '1/sqrt(x)[0.01,10]'
+e19_3	0	34	e19_opcost.py '1/sqrt(x)[0.01,100]'
+e19_4	0	34	e19_opcost.py 'GELU'
+e19_5	0	34	e19_opcost.py 'SiLU'
+e19_6	0	120	e19_opcost.py 'softmax-n64'
+e19_8	0	27	e19_opcost.py 'RMSNorm-d768'
+e19_9	0	27	e19_opcost.py 'LayerNorm-d768'
+e11_norm_150_hybrid	0	85	e11_matched_ops.py norm 150 hybrid
+e11_norm_8192_hybrid	0	86	e11_matched_ops.py norm 8192 hybrid
+e11_softmax_64	0	18	e11_matched_ops.py softmax 64 8
+e11_softmax_128	0	19	e11_matched_ops.py softmax 128 8
+e20_spu	0	60	e20_spu_client.py unshaped
+e19_7	0	397	e19_opcost.py softmax-n512
+e14x_1gbit_4	0	528	e14_block_network.py 1gbit 4
+e14x_100mbit_2	0	1025	e14_block_network.py 100mbit 2
+baseline_poly	0	12	baseline_ckks_poly.py --out ../results/paper/baseline_ckks_poly.jsonl
+c5_newton	0	52	a100/c5_baseline_newton.py --out ../results/paper/c5_newton.jsonl
+e11_norm_150_ckks119_t4	0	12	e11_matched_ops.py norm 150 ckks 119 4
+e11_norm_150_ckks495_t2	0	14	e11_matched_ops.py norm 150 ckks 495 2
+e11_norm_150_ckks495_t4	0	19	e11_matched_ops.py norm 150 ckks 495 4
+e11_norm_8192_ckks119_t4	0	12	e11_matched_ops.py norm 8192 ckks 119 4
+e11_norm_8192_ckks495_t2	0	14	e11_matched_ops.py norm 8192 ckks 495 2
+e11_norm_8192_ckks495_t4	0	19	e11_matched_ops.py norm 8192 ckks 495 4
+comm_measure	0	27	comm_measure.py
+c8_comm	0	3	a100/c8_comm_opt.py --depth 12 --out ../results/paper/c8_comm.jsonl
+c8c_levels	0	3	a100/c8c_levels.py --depth 12 --out ../results/paper/c8c_levels.jsonl
+c8d_compress	0	43	a100/c8d_tfhe_compress.py --B 9 --chunk 16 --out ../results/paper/c8d.jsonl
+c8e_pack_1024	0	1	a100/c8e_pack.py --n 1024 --slots 32768 --depth 12 --out ../results/paper/c8e_1024.jsonl
+c8e_pack_512	0	1	a100/c8e_pack.py --n 512 --slots 32768 --depth 12 --out ../results/paper/c8e_512.jsonl
+c12_pbs_norm	0	13	a100/c12_pbs_norm.py --out ../results/paper/c12.jsonl
+c5d_prod	0	56	a100/c5d_compare_switch.py --mode prod --nv 8,64,256 --out ../results/paper/c5d_prod.jsonl
+e10_encrypted_3	0	475	e10_encrypted.py 3
+e10_encrypted_5	0	465	e10_encrypted.py 5
+e10_encrypted_6	0	469	e10_encrypted.py 6
+e10_encrypted_7	0	469	e10_encrypted.py 7
+e10_encrypted_8	0	454	e10_encrypted.py 8
+e10_encrypted_9	0	463	e10_encrypted.py 9
+e24_lambda_full	0	357	e24_lambda_full.py
+e8_softmax_1024_8	0	719	e8_softmax.py 1024 8 1
+security_report	0	3	security_report.py
+c1_rsqrt_norm_s8	0	605	a100/c1_stress_final.py --circuit rsqrt_norm --chunk 1 --elements 1000000 --seed 8 --max_seconds 600 --rerun 3 --out ../results/paper/c1_real.jsonl
+c1_inv100_s7	0	620	a100/c1_stress_final.py --circuit inv100 --chunk 4 --elements 1000000 --seed 7 --max_seconds 600 --rerun 3 --out ../results/paper/c1_real.jsonl
+c1_gelu11_s7	0	613	a100/c1_stress_final.py --circuit gelu11 --chunk 4 --elements 1000000 --seed 7 --max_seconds 600 --rerun 3 --out ../results/paper/c1_real.jsonl
+e15_flood	0	4	e15_mpmask.py flood
+e25_ckks_boot_3	0	238	e25_block_ckks_boot.py 3 --weights ../results/e10_model.npz --out ../results/e25_block_ckks_boot.jsonl

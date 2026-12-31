@@ -1,0 +1,292 @@
+{
+ "stress_exp8": {
+  "p_error": 9.610405326225776e-11,
+  "global_p_error": 9.610405326225776e-11,
+  "lwe_secret_keys": [
+   {
+    "id": 0,
+    "dimension": 2048,
+    "key_type": "binary"
+   },
+   {
+    "id": 1,
+    "dimension": 707,
+    "key_type": "binary"
+   }
+  ],
+  "bootstrap_keys": [
+   {
+    "glwe_dimension": 2,
+    "polynomial_size": 1024,
+    "levels": 3,
+    "base_log": 12,
+    "noise_variance": 8.442253112932959e-31
+   }
+  ],
+  "keyswitch_keys": [
+   {
+    "input_dimension": 2048,
+    "output_dimension": 707,
+    "levels": 6,
+    "base_log": 2,
+    "noise_variance": 4.710560051164782e-10
+   }
+  ],
+  "ciphertext_modulus_bits": 64,
+  "estimator_mode": "full",
+  "estimates_log2_rop": {
+   "bootstrap": [
+    {
+     "usvp": 131.3802194268233,
+     "bdd": 130.43094914721758,
+     "bdd_hybrid": 130.44282106671892,
+     "bdd_mitm_hybrid": 157.38080297745125,
+     "dual": 133.60624459999104,
+     "dual_hybrid": 128.90662740589568
+    }
+   ],
+   "keyswitch": [
+    {
+     "usvp": 135.49745782988876,
+     "bdd": 132.78255352873845,
+     "bdd_hybrid": 132.802249743116,
+     "bdd_mitm_hybrid": 161.85944031537596,
+     "dual": 139.89044680600088,
+     "dual_hybrid": 128.35796375843847
+    }
+   ]
+  }
+ },
+ "seg_rsqrt_chunk1": {
+  "p_error": 8.476250360835575e-11,
+  "global_p_error": 8.476250360835575e-11,
+  "lwe_secret_keys": [
+   {
+    "id": 0,
+    "dimension": 2048,
+    "key_type": "binary"
+   },
+   {
+    "id": 1,
+    "dimension": 751,
+    "key_type": "binary"
+   }
+  ],
+  "bootstrap_keys": [
+   {
+    "glwe_dimension": 1,
+    "polynomial_size": 2048,
+    "levels": 4,
+    "base_log": 9,
+    "noise_variance": 8.442253112932959e-31
+   }
+  ],
+  "keyswitch_keys": [
+   {
+    "input_dimension": 2048,
+    "output_dimension": 751,
+    "levels": 7,
+    "base_log": 2,
+    "noise_variance": 9.825359289659464e-11
+   }
+  ],
+  "ciphertext_modulus_bits": 64,
+  "estimator_mode": "full",
+  "estimates_log2_rop": {
+   "bootstrap": [
+    {
+     "usvp": 131.3802194268233,
+     "bdd": 130.43094914721758,
+     "bdd_hybrid": 130.44282106671892,
+     "bdd_mitm_hybrid": 157.38080297745125,
+     "dual": 133.60624459999104,
+     "dual_hybrid": 128.90662740589568
+    }
+   ],
+   "keyswitch": [
+    {
+     "usvp": 135.10693485072204,
+     "bdd": 132.59119720761578,
+     "bdd_hybrid": 132.61460647853332,
+     "bdd_mitm_hybrid": 161.52148338778102,
+     "dual": 139.38628155646046,
+     "dual_hybrid": 128.28858042741584
+    }
+   ]
+  }
+ },
+ "seg_inv100_chunk4": {
+  "p_error": 8.476250360835575e-11,
+  "global_p_error": 8.476250360835575e-11,
+  "lwe_secret_keys": [
+   {
+    "id": 0,
+    "dimension": 2048,
+    "key_type": "binary"
+   },
+   {
+    "id": 1,
+    "dimension": 751,
+    "key_type": "binary"
+   }
+  ],
+  "bootstrap_keys": [
+   {
+    "glwe_dimension": 1,
+    "polynomial_size": 2048,
+    "levels": 4,
+    "base_log": 9,
+    "noise_variance": 8.442253112932959e-31
+   }
+  ],
+  "keyswitch_keys": [
+   {
+    "input_dimension": 2048,
+    "output_dimension": 751,
+    "levels": 7,
+    "base_log": 2,
+    "noise_variance": 9.825359289659464e-11
+   }
+  ],
+  "ciphertext_modulus_bits": 64,
+  "estimator_mode": "full",
+  "estimates_log2_rop": {
+   "bootstrap": [
+    {
+     "usvp": 131.3802194268233,
+     "bdd": 130.43094914721758,
+     "bdd_hybrid": 130.44282106671892,
+     "bdd_mitm_hybrid": 157.38080297745125,
+     "dual": 133.60624459999104,
+     "dual_hybrid": 128.90662740589568
+    }
+   ],
+   "keyswitch": [
+    {
+     "usvp": 135.10693485072204,
+     "bdd": 132.59119720761578,
+     "bdd_hybrid": 132.61460647853332,
+     "bdd_mitm_hybrid": 161.52148338778102,
+     "dual": 139.38628155646046,
+     "dual_hybrid": 128.28858042741584
+    }
+   ]
+  }
+ },
+ "taylor_gelu11_chunk4": {
+  "p_error": 9.899878791225429e-11,
+  "global_p_error": 9.899878791225429e-11,
+  "lwe_secret_keys": [
+   {
+    "id": 0,
+    "dimension": 2048,
+    "key_type": "binary"
+   },
+   {
+    "id": 1,
+    "dimension": 746,
+    "key_type": "binary"
+   }
+  ],
+  "bootstrap_keys": [
+   {
+    "glwe_dimension": 2,
+    "polynomial_size": 1024,
+    "levels": 4,
+    "base_log": 9,
+    "noise_variance": 8.442253112932959e-31
+   }
+  ],
+  "keyswitch_keys": [
+   {
+    "input_dimension": 2048,
+    "output_dimension": 746,
+    "levels": 7,
+    "base_log": 2,
+    "noise_variance": 1.174095577753739e-10
+   }
+  ],
+  "ciphertext_modulus_bits": 64,
+  "estimator_mode": "full",
+  "estimates_log2_rop": {
+   "bootstrap": [
+    {
+     "usvp": 131.3802194268233,
+     "bdd": 130.43094914721758,
+     "bdd_hybrid": 130.44282106671892,
+     "bdd_mitm_hybrid": 157.38080297745125,
+     "dual": 133.60624459999104,
+     "dual_hybrid": 128.90662740589568
+    }
+   ],
+   "keyswitch": [
+    {
+     "usvp": 135.3052860895229,
+     "bdd": 132.59218021525066,
+     "bdd_hybrid": 132.6048987347444,
+     "bdd_mitm_hybrid": 161.56207585911915,
+     "dual": 139.37813709190993,
+     "dual_hybrid": 128.2824658547758
+    }
+   ]
+  }
+ },
+ "taylor_exp_softmax_chunk4": {
+  "p_error": 9.811344617063267e-11,
+  "global_p_error": 9.811344617063267e-11,
+  "lwe_secret_keys": [
+   {
+    "id": 0,
+    "dimension": 2048,
+    "key_type": "binary"
+   },
+   {
+    "id": 1,
+    "dimension": 740,
+    "key_type": "binary"
+   }
+  ],
+  "bootstrap_keys": [
+   {
+    "glwe_dimension": 1,
+    "polynomial_size": 2048,
+    "levels": 4,
+    "base_log": 9,
+    "noise_variance": 8.442253112932959e-31
+   }
+  ],
+  "keyswitch_keys": [
+   {
+    "input_dimension": 2048,
+    "output_dimension": 740,
+    "levels": 7,
+    "base_log": 2,
+    "noise_variance": 1.4538830269112684e-10
+   }
+  ],
+  "ciphertext_modulus_bits": 64,
+  "estimator_mode": "full",
+  "estimates_log2_rop": {
+   "bootstrap": [
+    {
+     "usvp": 131.3802194268233,
+     "bdd": 130.43094914721758,
+     "bdd_hybrid": 130.44282106671892,
+     "bdd_mitm_hybrid": 157.38080297745125,
+     "dual": 133.60624459999104,
+     "dual_hybrid": 128.90662740589568
+    }
+   ],
+   "keyswitch": [
+    {
+     "usvp": 135.29924969979223,
+     "bdd": 132.65935674548322,
+     "bdd_hybrid": 132.68814453285773,
+     "bdd_mitm_hybrid": 161.61332456539043,
+     "dual": 139.6557079999057,
+     "dual_hybrid": 129.52233347137516
+    }
+   ]
+  }
+ }
+}

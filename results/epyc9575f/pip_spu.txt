@@ -1,0 +1,12 @@
+[1mcachetools[0m==8.0.5
+[1mcloudpickle[0m==3.1.3
+[1mdill[0m==0.4.1
+[1mjax[0m==0.4.34
+[1mjaxlib[0m==0.4.34
+[1mml-dtypes[0m==0.5.4
+[1mmultiprocess[0m==0.70.19
+[1mnumpy[0m==1.26.4
+[1mopt-einsum[0m==3.4.0
+[1mscipy[0m==1.17.1
+[1mspu[0m==0.9.5
+[1mtermcolor[0m==3.4.0

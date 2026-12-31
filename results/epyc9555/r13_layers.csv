@@ -1,0 +1,5 @@
+layers,hybrid_server_days,hybrid_gelu_traffic_GB_lower_bound,transfer_s_100Mbps,transfer_s_1Gbps
+1,7.9,290,23215,2321
+6,47.6,1741,139288,13929
+12,95.2,3482,278575,27858
+24,190.3,6964,557151,55715

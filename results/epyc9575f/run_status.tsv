@@ -1,0 +1,97 @@
+probe_mask	0	3	probe_mask.py
+c4_decoder	0	22	a100/c4_decoder_vs_cell.py --slots 1024 --trials 2 --out ../results/paper/c4_decoder.jsonl
+c2_index	0	2	a100/c2_index_check.py --samples 2000000 --out ../results/paper/c2_index.jsonl
+t9	0	559	bench_rosetta.py table9 --samples 64 --out ../results/paper/tables.jsonl
+t9_fast	0	264	bench_rosetta.py pareto9 --samples 64 --out ../results/paper/tables.jsonl
+t10	0	263	bench_rosetta.py table10 --samples 32 --out ../results/paper/tables.jsonl
+t6_d768	0	366	bench_rosetta.py table6 --dims 768 --s2 150,8192 --runs 5 --out ../results/paper/tables.jsonl
+t9_rep	0	731	a100/c9_repeat_tables.py --table 9 --samples 8 --repeats 3 --out ../results/paper/c9_table9.jsonl
+t10_rep	0	286	a100/c9_repeat_tables.py --table 10 --samples 8 --repeats 3 --out ../results/paper/c9_table10.jsonl
+t9_chunk16	0	577	a100/c9_repeat_tables.py --table 9 --samples 64 --chunk 16 --repeats 1 --out ../results/paper/c9_table9_chunk16.jsonl
+t10_chunk16	0	214	a100/c9_repeat_tables.py --table 10 --samples 32 --chunk 16 --repeats 1 --out ../results/paper/c9_table10_chunk16.jsonl
+t6_d2048	0	246	a100/c9_repeat_tables.py --table 6 --d 2048 --repeats 3 --out ../results/paper/c9_table6_d2048.jsonl
+t6_d4096	0	244	a100/c9_repeat_tables.py --table 6 --d 4096 --repeats 3 --out ../results/paper/c9_table6_d4096.jsonl
+t6_mean2	0	119	a100/c9_repeat_tables.py --table 6 --s2 150 --mean 2.0 --repeats 3 --out ../results/paper/c13_table6_mean2.jsonl
+softmax_n64	0	114	bench_rosetta.py table4 --n 64 --M 8 --out ../results/paper/softmax_n64.jsonl
+softmax_n128	0	1485	a100/c6_softmax_repeat.py --n 128 --R 8,16,32 --repeats 3 --out ../results/paper/softmax_n128.jsonl
+softmax_n512	0	820	a100/c6_softmax_repeat.py --n 512 --R 8,16 --repeats 1 --out ../results/paper/softmax_n512.jsonl
+softmax_n1024	0	760	a100/c6_softmax_repeat.py --n 1024 --R 8 --repeats 1 --out ../results/paper/softmax_n1024.jsonl
+stress_run1	0	114	stress.py 8 8 16 30 --cpu
+stress_run2	0	216	stress.py 8 8 16 60 --cpu
+stress_run3	0	232	stress2.py 8 8 16 60 1e-14 mono
+c1_exp_soft_s7	0	607	a100/c1_stress_final.py --circuit exp_soft --chunk 16 --elements 1000000 --seed 7 --max_seconds 600 --rerun 3 --out ../results/paper/c1_real.jsonl
+c1_exp_soft_s8	0	612	a100/c1_stress_final.py --circuit exp_soft --chunk 16 --elements 1000000 --seed 8 --max_seconds 600 --rerun 3 --out ../results/paper/c1_real.jsonl
+c1_rsqrt_norm_s7	0	622	a100/c1_stress_final.py --circuit rsqrt_norm --chunk 1 --elements 1000000 --seed 7 --max_seconds 600 --rerun 3 --out ../results/paper/c1_real.jsonl
+e1_hybrid	0	209	e1_matched.py hybrid
+e1_baseline	0	56	e1_matched.py baseline
+e3_rsqrt_unshaped	0	26	e3_network.py unshaped rsqrt
+e3_gelu_unshaped	0	32	e3_network.py unshaped gelu
+e3_rsqrt_1gbit	0	32	e3_network.py 1gbit rsqrt
+e3_gelu_1gbit	0	40	e3_network.py 1gbit gelu
+e3_rsqrt_100mbit	0	80	e3_network.py 100mbit rsqrt
+e3_gelu_100mbit	0	96	e3_network.py 100mbit gelu
+e6_boot_32768	0	17	e6_bootstrap.py 32768
+e7_costmodel	0	1	e7_costmodel.py
+e4_lambda	0	24	e4_security.py lambda
+e2_spu_unshaped	0	49	e2_twoparty.py unshaped
+e10_model	0	10	e10_model.py
+e10_encrypted_0	0	476	e10_encrypted.py 0
+e11_norm_150_hybrid	0	85	e11_matched_ops.py norm 150 hybrid
+e11_norm_150_ckks119_t2	0	9	e11_matched_ops.py norm 150 ckks 119 2
+e11_norm_8192_hybrid	0	87	e11_matched_ops.py norm 8192 hybrid
+e11_norm_8192_ckks119_t2	0	9	e11_matched_ops.py norm 8192 ckks 119 2
+e2_spu_1gbit	0	50	e2_twoparty.py 1gbit
+e2_spu_100mbit	0	60	e2_twoparty.py 100mbit
+e14_block_1gbit	0	553	e14_block_network.py 1gbit 2
+e15_lambda	0	10	e15_mpmask.py lambda
+e19_0	0	34	e19_opcost.py '1/x[0.01,10]'
+e19_1	0	34	e19_opcost.py '1/x[0.01,100]'
+e19_2	0	32	e19_opcost.py '1/sqrt(x)[0.01,10]'
+e19_3	0	35	e19_opcost.py '1/sqrt(x)[0.01,100]'
+e19_4	0	33	e19_opcost.py GELU
+e19_5	0	33	e19_opcost.py SiLU
+e19_6	0	121	e19_opcost.py softmax-n64
+e19_8	0	26	e19_opcost.py RMSNorm-d768
+e19_9	0	26	e19_opcost.py LayerNorm-d768
+e4_formation	0	2	e4_security.py formation
+e4_noise	0	8	e4_security.py noise
+e4_distinguisher	0	4	e4_security.py distinguisher
+e4_ciphertext	0	88	e4_security.py ciphertext
+e4_fix	0	54	e4_security.py fix
+e13_security	0	11	e13_security.py
+e17_malicious	0	152	e17_malicious.py
+e3_malicious	0	44	e3_network.py unshaped malicious
+e6_boot_4096	0	10	e6_bootstrap.py 4096
+e6b_boot_0	0	0	e6b_bootstrap.py 4096 4 50 1
+e6b_boot_1	0	0	e6b_bootstrap.py 4096 3 50 2
+e6b_boot_2	0	7	e6b_bootstrap.py 16 3 50 1
+e6b_boot_3	0	8	e6b_bootstrap.py 4096 3 59 1
+e6_sweep	0	21	e6_bootstrap.py 4096 sweep
+e14_block_100mbit	0	1034	e14_block_network.py 100mbit 4
+e10_encrypted_1	0	482	e10_encrypted.py 1
+e18_prepare	0	3	e18_prepare.py
+e18_spu_unshaped	0	63	e18_spu_block.py unshaped
+e18_spu_1gbit	0	71	e18_spu_block.py 1gbit
+e18_spu_100mbit	0	148	e18_spu_block.py 100mbit
+e16_model	0	5	e16_model.py
+e12_inspect	0	4	e12_inspect.py
+e12_widths	0	3	e12_widths.py
+e5_masked	0	905	e5_stress.py masked 900
+e5_unmasked	0	903	e5_stress.py unmasked 900
+e5_boundary	0	604	e5_stress.py boundary 600
+e5_amplified_1e-2	0	612	e5_stress.py amplified_1e-2 600
+e5_amplified_1e-2_unmasked	0	710	e5_stress.py amplified_1e-2_unmasked 700
+e5_amplified_1e-3	0	1507	e5_stress.py amplified_1e-3 1500
+e5_amplified_1e-3_unmasked	0	1502	e5_stress.py amplified_1e-3_unmasked 1500
+e12_stages	0	2403	e12_stages.py 0.01 2400
+e12_coarse0_inv100	0	110	e12_coarse0.py inv100 16
+e12_coarse0_norm150	0	301	e12_coarse0.py norm150 4
+e8_softmax_64	0	346	e8_softmax.py 64 8 3
+e8_softmax_128_8	0	497	e8_softmax.py 128 8 3
+e8_softmax_128_16	0	543	e8_softmax.py 128 16 3
+e8_softmax_128_32	0	611	e8_softmax.py 128 32 3
+e8_softmax_512_8	0	487	e8_softmax.py 512 8 1
+e8_softmax_512_16	0	511	e8_softmax.py 512 16 1
+e23_fix_inv100	0	181	e23_fixcost.py inv100
+e23_fix_norm150	0	125	e23_fixcost.py norm150
+e16_encrypted	0	479	e16_encrypted.py 0 1

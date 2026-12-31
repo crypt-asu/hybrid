@@ -1,0 +1,23 @@
+{
+ "n_test": 360,
+ "acc_float": 0.9416666666666667,
+ "acc_protocol_simulation": 0.9416666666666667,
+ "argmax_agreement": 1.0,
+ "max_logit_error": 0.003574667636844525,
+ "logit_rmse": 0.0005283542169417142,
+ "variance_range": [
+  0.08889751354909865,
+  9.540022377366041
+ ],
+ "var_hi_used": 16.0,
+ "score_clip_fraction": 0.0,
+ "err_after_ln1": 5.277904982037285e-05,
+ "err_attention": 7.184017184114211e-05,
+ "err_after_block": 0.0034727723042919934,
+ "softmax_row_sum_range": [
+  0.9999996495902818,
+  0.9999999999999342
+ ],
+ "softmax_negative_entries": 0,
+ "train_acc_float": 1.0
+}

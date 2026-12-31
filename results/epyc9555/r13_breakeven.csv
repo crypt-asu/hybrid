@@ -1,0 +1,5 @@
+slots,level_budget,scaling_bits,levels_after,bootstrap_s,precision_bits,data_ciphertexts,breakeven_bootstraps_per_layer,breakeven_bootstraps_per_ciphertext
+32768,"[3, 3]",50,6,4.83,7.2,19,141957,7471
+4096,"[3, 3]",50,6,2.59,8.9,145,264601,1824
+4096,"[2, 2]",59,2,3.35,16.3,145,204340,1409
+4096,"[3, 3]",59,2,2.19,16.3,145,312770,2157
