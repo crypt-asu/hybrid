@@ -1,0 +1,4 @@
+RESULT {"table": "6", "kind": "rms", "d": 768, "s2_max": 150.0, "cfg": {"nseg": 4, "Bp": 10, "Bc": 12, "Bo": 15}, "pbs_per_scalar": 11, "p_error": 8.476250360835575e-11, "global_p_error": 8.476250360835575e-11}
+RESULT {"table": "6", "kind": "layer", "d": 768, "s2_max": 150.0, "cfg": {"nseg": 4, "Bp": 10, "Bc": 12, "Bo": 15}, "pbs_per_scalar": 11, "p_error": 8.476250360835575e-11, "global_p_error": 8.476250360835575e-11}
+RESULT {"table": "6", "kind": "rms", "d": 768, "s2_max": 8192.0, "cfg": {"nseg": 4, "Bp": 10, "Bc": 14, "Bo": 15}, "pbs_per_scalar": 11, "p_error": 8.476250360835575e-11, "global_p_error": 8.476250360835575e-11}
+RESULT {"table": "6", "kind": "layer", "d": 768, "s2_max": 8192.0, "cfg": {"nseg": 4, "Bp": 10, "Bc": 14, "Bo": 15}, "pbs_per_scalar": 11, "p_error": 8.476250360835575e-11, "global_p_error": 8.476250360835575e-11}

@@ -1,0 +1,13 @@
+{"mults_by_one": 0, "level": 0, "bytes": 14682365, "max_error": 4.358682872407371e-07, "decrypts_ok": true}
+{"mults_by_one": 1, "level": 0, "bytes": 14682365, "max_error": 4.358682872407371e-07, "decrypts_ok": true}
+{"mults_by_one": 2, "level": 1, "bytes": 13634251, "max_error": 4.096887096238788e-08, "decrypts_ok": true}
+{"mults_by_one": 3, "level": 2, "bytes": 12585577, "max_error": 6.155296227916551e-05, "decrypts_ok": true}
+{"mults_by_one": 4, "level": 3, "bytes": 11536919, "max_error": 0.000601332625365103, "decrypts_ok": true}
+{"mults_by_one": 5, "level": 4, "bytes": 10488245, "max_error": 0.000910323103880728, "decrypts_ok": true}
+{"mults_by_one": 6, "level": 5, "bytes": 9439571, "max_error": 0.0003803186025379546, "decrypts_ok": true}
+{"mults_by_one": 7, "level": 6, "bytes": 8390913, "max_error": 0.0007512979116199858, "decrypts_ok": true}
+{"mults_by_one": 8, "level": 7, "bytes": 7342239, "max_error": 0.0018787793721912749, "decrypts_ok": true}
+{"mults_by_one": 9, "level": 8, "bytes": 6293581, "max_error": 0.001118462523436392, "decrypts_ok": true}
+{"mults_by_one": 10, "level": 9, "bytes": 5244907, "max_error": 0.000732701262450064, "decrypts_ok": true}
+{"mults_by_one": 11, "level": 10, "bytes": 4196233, "max_error": 0.0018091611470936186, "decrypts_ok": true}
+{"mults_by_one": 12, "level": 11, "bytes": 3147575, "max_error": 0.0003433637227772124, "decrypts_ok": true}
