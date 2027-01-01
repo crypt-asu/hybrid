@@ -4,7 +4,7 @@ security level setting  : SecurityLevel.HEStd_128_classic
 secret key distribution : SecretKeyDist.UNIFORM_TERNARY
 key switching technique : KeySwitchTechnique.HYBRID
 ciphertext modulus log2Q: 586.0 bits (first mod 53 + 13 x 41)
-HE-Standard max log2Q at N=2^16, 128-bit classic: 1772 bits (Q below it => >=128-bit security)
+context accepted by OpenFHE at HEStd_128_classic
 
 === TFHE (Concrete) ===
 Configuration.security_level default: SecurityLevel.SECURITY_128_BITS
